@@ -203,9 +203,9 @@ export const halfDayCopy = {
 };
 
 const halfDayStops = [
-  { slug: "lava-bantal-berbah", time: "09:45", id: "Amati bentuk lava dari titik pandang di tepi sungai. Setelah hujan, tetap di jalur atas dan hindari batu basah di tepi air.", en: "Look for rounded lava forms from a riverside viewpoint. After rain, stay on the upper path and keep off wet rocks by the water." },
-  { slug: "tebing-breksi", time: "11:00", id: "Lihat relief dari pelataran bawah lebih dulu. Naik melalui tangga yang dibuka bila ingin melihat panorama dari atas.", en: "See the reliefs from the lower court first, then take the open staircase if you want a view from above." },
-  { slug: "candi-ijo", time: "12:15", id: "Pemberhentian opsional. Minta pengemudi menggunakan pin Candi Ijo, lalu berjalan dari teras masuk menuju candi induk.", en: "Optional stop. Ask your driver to use the Candi Ijo pin, then walk from the entrance terrace toward the main temple." },
+  { slug: "lava-bantal-berbah", time: "09:45", stay: "25–35", id: "Amati bentuk lava dari titik pandang di tepi sungai. Setelah hujan, tetap di jalur atas dan hindari batu basah di tepi air.", en: "Look for rounded lava forms from a riverside viewpoint. After rain, stay on the upper path and keep off wet rocks by the water." },
+  { slug: "tebing-breksi", time: "11:00", stay: "45–60", id: "Lihat relief dari pelataran bawah lebih dulu. Naik melalui tangga yang dibuka bila ingin melihat panorama dari atas.", en: "See the reliefs from the lower court first, then take the open staircase if you want a view from above." },
+  { slug: "candi-ijo", time: "12:15", stay: "25–35", id: "Pemberhentian opsional. Minta pengemudi menggunakan pin Candi Ijo, lalu berjalan dari teras masuk menuju candi induk.", en: "Optional stop. Ask your driver to use the Candi Ijo pin, then walk from the entrance terrace toward the main temple." },
 ];
 
 function HalfDayLink({ lang }: { lang: Language }) {
@@ -218,6 +218,31 @@ export function HalfDay({ lang }: { lang: Language }) {
   return <GuideLayout lang={lang} path={halfDayPath} title={t.title}>
     <h1>{t.title}</h1>
     <p className="kalasan-deck">{t.intro}</p>
+    <section className="kalasan-body" aria-labelledby="half-day-at-a-glance">
+      <h2 id="half-day-at-a-glance">{id ? "Rencana singkat dari Yogyakarta" : "At a glance from Yogyakarta"}</h2>
+      <p>{id
+        ? "Dari pusat Kota Yogyakarta, ambil mobil sewaan dengan pengemudi atau gunakan layanan kendaraan daring. Arahkan kendaraan ke Candi Sambisari di Purwomartani, Kalasan, melalui koridor Jalan Jogja–Solo. Jika memakai kendaraan daring, atur penjemputan berikutnya sebelum meninggalkan tiap titik turun."
+        : "From central Yogyakarta, hire a car with a driver or use a ride-hailing service. Head east along the Jogja–Solo road corridor to Sambisari Temple in Purwomartani, Kalasan. If using ride-hailing, arrange your next pickup before leaving each drop-off point."}{" "}
+        <a href="https://maps.app.goo.gl/YHZQSSJ9LiyG6KUq8">{id ? "Buka peta titik awal ↗" : "Open the starting point in Maps ↗"}</a>
+      </p>
+      <p>{id
+        ? "Lanjutkan dengan kendaraan ke Lava Bantal di Watuadeg, Berbah, lalu ke Tebing Breksi di Sambirejo. Perkiraan empat jam dihitung dari kedatangan di Candi Sambisari dan mencakup perjalanan antarstop. Sisihkan waktu terpisah untuk perjalanan dari dan kembali ke pusat kota."
+        : "Continue by vehicle to Lava Bantal in Watuadeg, Berbah, then to Tebing Breksi in Sambirejo. The four-hour estimate starts on arrival at Sambisari Temple and includes transfers between stops. Allow extra time for the journey from and back to the city centre."}
+      </p>
+      <h3>{id ? "Saran waktu di tiap tempat" : "Suggested time at each stop"}</h3>
+      <ul>
+        <li>Candi Sambisari · 45–60 {id ? "menit" : "minutes"}</li>
+        {halfDayStops.map(stop => {
+          const place = attractions.find(item => item.slug === stop.slug)!;
+          return <li key={stop.slug}><a href={localizedPath(lang, attractionPath(place))}>{place.name}</a> · {stop.stay} {id ? "menit" : "minutes"}</li>;
+        })}
+      </ul>
+      <p><strong>{id ? "Jika waktu terbatas" : "Short on time"}:</strong>{" "}
+        {id
+          ? "Lewati Candi Ijo lebih dulu dan akhiri rute di Tebing Breksi. Jika hanya sempat dua tempat, kunjungi Candi Sambisari lalu langsung ke Tebing Breksi, tanpa singgah di Lava Bantal."
+          : "Skip Candi Ijo first and finish at Tebing Breksi. If you only have time for two stops, visit Sambisari Temple, then go straight to Tebing Breksi and leave out Lava Bantal."}
+      </p>
+    </section>
     <figure className="kalasan-photo">
       <img src="/01-sambisari-main-temple-crisco1492.jpg" alt="Candi Sambisari" />
       <figcaption><a href="https://commons.wikimedia.org/wiki/Category:Sambisari_Temple">Crisco 1492 / Wikimedia Commons</a></figcaption>
