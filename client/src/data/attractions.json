@@ -77,7 +77,12 @@
       "id": "Balai Pelestarian Kebudayaan Wilayah X",
       "en": "Balai Pelestarian Kebudayaan Region X"
     },
-    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/421/candi-sari"
+    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/421/candi-sari",
+    "rating": {
+      "id": "4,5/5 · 1.186 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.5/5 · 1,186 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/134463/sari-temple"
   },
   {
     "slug": "candi-kedulan",
@@ -125,7 +130,12 @@
       "id": "Balai Pelestarian Kebudayaan Wilayah X meneruskan pelestarian yang dimulai oleh kantor cagar budaya DIY bersama Universitas Gadjah Mada.",
       "en": "Balai Pelestarian Kebudayaan Region X continues the conservation work begun by the Yogyakarta heritage office with Universitas Gadjah Mada."
     },
-    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/2254/situs-kedulan"
+    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/2254/situs-kedulan",
+    "rating": {
+      "id": "4,5/5 · 900 ulasan Google Maps, ditampilkan oleh Jogjagem (diakses 8 Desember 2026).",
+      "en": "4.5/5 · 900 Google Maps reviews, displayed by Jogjagem (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://www.jogjagem.com/destinations/candi-kedulan"
   },
   {
     "slug": "candi-gebang",
@@ -173,7 +183,12 @@
       "id": "Balai Pelestarian Cagar Budaya DIY menangani pelestarian tapak dalam catatan pemugaran.",
       "en": "The Yogyakarta heritage conservation office is identified in restoration records as steward of the site."
     },
-    "operatorSource": "https://repositori.kemendikdasmen.go.id/18718/1/JURNAL%20WIDYA%20PRABHA%20NO.06-VI-2017.pdf#page=64"
+    "operatorSource": "https://repositori.kemendikdasmen.go.id/18718/1/JURNAL%20WIDYA%20PRABHA%20NO.06-VI-2017.pdf#page=64",
+    "rating": {
+      "id": "4,4/5 · 880 ulasan Google Maps, ditampilkan oleh Jogjagem (diakses 8 Desember 2026).",
+      "en": "4.4/5 · 880 Google Maps reviews, displayed by Jogjagem (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://www.jogjagem.com/destinations/candi-gebang"
   },
   {
     "slug": "prambanan",
@@ -215,7 +230,12 @@
     "hours": {
       "id": "Taman mulai buka pukul 06.30 WIB setiap hari; cek jam akses halaman candi pada tiket.",
       "en": "The park opens at 06:30 WIB daily. Check the ticket for access times to the temple court."
-    }
+    },
+    "rating": {
+      "id": "4,7/5 · 109.427 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 109,427 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/id/place/details/1878/candi-prambanan"
   },
   {
     "slug": "ratu-boko",
@@ -257,7 +277,12 @@
     "hours": {
       "id": "Mulai pukul 07.00 WIB setiap hari sesuai halaman tiket.",
       "en": "From 07:00 WIB daily according to the ticket page."
-    }
+    },
+    "rating": {
+      "id": "4,7/5 · 15.495 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 15,495 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/80975"
   },
   {
     "slug": "candi-ijo",
@@ -355,7 +380,12 @@
       "id": "Balai Pelestarian Kebudayaan Wilayah X mengelola situs ini.",
       "en": "Balai Pelestarian Kebudayaan Region X manages this site."
     },
-    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/3246/candi-barong"
+    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/3246/candi-barong",
+    "rating": {
+      "id": "4,6/5 · 919 ulasan Google Maps, ditampilkan oleh Jogjagem (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 919 Google Maps reviews, displayed by Jogjagem (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://www.jogjagem.com/en/destinations/candi-barong"
   },
   {
     "slug": "candi-banyunibo",
@@ -399,7 +429,12 @@
       "id": "Balai Pelestarian Kebudayaan Wilayah X (pelestarian situs)",
       "en": "Balai Pelestarian Kebudayaan Region X (site conservation)"
     },
-    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/321/candi-banyunibo"
+    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/321/candi-banyunibo",
+    "rating": {
+      "id": "4,5/5 · 892 ulasan Google Maps, ditampilkan oleh Jogjagem (diakses 8 Desember 2026).",
+      "en": "4.5/5 · 892 Google Maps reviews, displayed by Jogjagem (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://www.jogjagem.com/destinations/candi-banyunibo"
   },
   {
     "slug": "candi-abang",
@@ -443,7 +478,12 @@
       "image": "/attractions/candi-abang-detail.webp",
       "id": "Detail batu di Situs Candi Abang",
       "en": "Stone detail at the Candi Abang site"
-    }
+    },
+    "rating": {
+      "id": "4,4/5 · 1.626 ulasan Google Maps, ditampilkan oleh Konco Jogja (diakses 8 Desember 2026).",
+      "en": "4.4/5 · 1,626 Google Maps reviews, displayed by Konco Jogja (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://koncojogja.com/hits-jogja/candi-abang"
   },
   {
     "slug": "lava-bantal-berbah",
@@ -591,7 +631,12 @@
       "en": "Visitor access was jointly managed by Klaten Regency and Balai Pelestarian Kebudayaan Region X under a 2022–2025 agreement."
     },
     "operatorSource": "https://web.disbudporapar.klaten.go.id/kabupaten-mauro-jambi-studi-tiru-pengelolaan-candi-di-kabupaten-klaten",
-    "addressEn": "Bugisan, Prambanan, Klaten, Central Java"
+    "addressEn": "Bugisan, Prambanan, Klaten, Central Java",
+    "rating": {
+      "id": "4,6/5 · 11.828 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 11,828 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/80977"
   },
   {
     "slug": "candi-sojiwan",
@@ -631,7 +676,12 @@
       "en": "Visitor access was jointly managed by Klaten Regency and Balai Pelestarian Kebudayaan Region X under a 2022–2025 agreement."
     },
     "operatorSource": "https://web.disbudporapar.klaten.go.id/kabupaten-mauro-jambi-studi-tiru-pengelolaan-candi-di-kabupaten-klaten",
-    "addressEn": "Kebon Dalem Kidul, Prambanan, Klaten, Central Java"
+    "addressEn": "Kebon Dalem Kidul, Prambanan, Klaten, Central Java",
+    "rating": {
+      "id": "4,6/5 · 2.809 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 2,809 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/134526/sojiwan-temple"
   },
   {
     "slug": "candi-kimpulan",
@@ -749,7 +799,12 @@
       "id": "Tentara Nasional Indonesia Angkatan Udara",
       "en": "Indonesian Air Force"
     },
-    "addressEn": "Adisutjipto Air Base complex, Banguntapan, Bantul"
+    "addressEn": "Adisutjipto Air Base complex, Banguntapan, Bantul",
+    "rating": {
+      "id": "4,6/5 · 15.507 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 15,507 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/134292/central-museum-of-the-air-force-dirgantara-mandala"
   },
   {
     "slug": "museum-affandi",
@@ -787,7 +842,12 @@
     "operator": {
       "id": "Yayasan Affandi",
       "en": "Affandi Foundation"
-    }
+    },
+    "rating": {
+      "id": "4,7/5 · 3.150 ulasan Google Maps, ditampilkan oleh Jogjagem (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 3,150 Google Maps reviews, displayed by Jogjagem (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://www.jogjagem.com/destinations/museum-affandi"
   },
   {
     "slug": "museum-ullen-sentalu",
@@ -825,7 +885,12 @@
     "operator": {
       "id": "Yayasan Ulating Blencong",
       "en": "Ulating Blencong Foundation"
-    }
+    },
+    "rating": {
+      "id": "4,7/5 · 11.909 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 11,909 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/1885/museum-ullen-sentalu"
   },
   {
     "slug": "museum-gunung-merapi",
@@ -871,7 +936,12 @@
     "fees": {
       "id": "Rp5.000 untuk pengunjung domestik dan Rp10.000 untuk wisatawan mancanegara. Ruang audiovisual memerlukan tiket terpisah.",
       "en": "Rp5,000 for domestic visitors and Rp10,000 for international visitors. The audiovisual room requires a separate ticket."
-    }
+    },
+    "rating": {
+      "id": "4,4/5 · 8.925 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.4/5 · 8,925 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/80802/merapi-volcano-museum"
   },
   {
     "slug": "taman-sari-yogyakarta",
@@ -911,7 +981,12 @@
       "en": "The Yogyakarta heritage conservation office has carried out restoration work on the Taman Sari buildings."
     },
     "operatorSource": "https://ejournal.unesa.ac.id/index.php/avatara/article/download/48072/40123#page=8",
-    "addressEn": "Patehan, Kraton, Yogyakarta City"
+    "addressEn": "Patehan, Kraton, Yogyakarta City",
+    "rating": {
+      "id": "4,6/5 · 45.993 ulasan Google Maps, ditampilkan oleh Konco Jogja (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 45,993 Google Maps reviews, displayed by Konco Jogja (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://koncojogja.com/wisata/taman-sari"
   },
   {
     "slug": "kraton-yogyakarta",
@@ -951,7 +1026,12 @@
       "en": "Kawedanan Radya Kartiyasa manages the parts of the palace open to visitors."
     },
     "operatorSource": "https://kratonjogja.id/",
-    "addressEn": "Yogyakarta Palace complex, Yogyakarta City"
+    "addressEn": "Yogyakarta Palace complex, Yogyakarta City",
+    "rating": {
+      "id": "4,6/5 · 37.940 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 37,940 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/19934"
   },
   {
     "slug": "benteng-vredeburg",
@@ -990,7 +1070,12 @@
       "id": "Museum dan Cagar Budaya (Indonesian Heritage Agency)",
       "en": "Indonesian Heritage Agency"
     },
-    "addressEn": "Jalan Margo Mulyo, Ngupasan, Yogyakarta City"
+    "addressEn": "Jalan Margo Mulyo, Ngupasan, Yogyakarta City",
+    "rating": {
+      "id": "4,7/5 · 20.997 ulasan Google Maps, ditampilkan oleh Konco Jogja (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 20,997 Google Maps reviews, displayed by Konco Jogja (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://koncojogja.com/wisata/benteng-vredeburg"
   },
   {
     "slug": "pasar-beringharjo",
@@ -1029,7 +1114,12 @@
       "id": "Dinas Perdagangan Kota Yogyakarta",
       "en": "Yogyakarta City Trade Office"
     },
-    "addressEn": "Jalan Margo Mulyo, Ngupasan, Yogyakarta City"
+    "addressEn": "Jalan Margo Mulyo, Ngupasan, Yogyakarta City",
+    "rating": {
+      "id": "4,6/5 · 90.734 ulasan Google Maps, ditampilkan oleh Inti Vision (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 90,734 Google Maps reviews, displayed by Inti Vision (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://www.ivi.co.id/places/ChIJYTfKAv73ei4RDEEL-U286zk/"
   },
   {
     "slug": "tugu-yogyakarta",
@@ -1069,7 +1159,12 @@
       "en": "The Palace of Yogyakarta is listed as the steward in the provincial register of historic monuments."
     },
     "operatorSource": "https://jogjabudaya.jogjaprov.go.id/pencarian/data/3/2019?page=1&sort=-nama",
-    "addressEn": "Junction of Jalan Jenderal Sudirman and Jalan Margo Utomo, Yogyakarta"
+    "addressEn": "Junction of Jalan Jenderal Sudirman and Jalan Margo Utomo, Yogyakarta",
+    "rating": {
+      "id": "4,8/5 · 54.272 ulasan Google Maps, ditampilkan oleh Go Tugu Jogja (data 19 Oktober 2026; diakses 8 Desember 2026).",
+      "en": "4.8/5 · 54,272 Google Maps reviews, displayed by Go Tugu Jogja (19 October 2026 snapshot; accessed 8 December 2026)."
+    },
+    "ratingSource": "https://gotugujogja.com/en/"
   },
   {
     "slug": "gembira-loka-zoo",
@@ -1109,7 +1204,12 @@
       "en": "PT Buana Alam Tirta operates Gembira Loka Zoo and Botanical Garden."
     },
     "operatorSource": "https://ppid.karantinaindonesia.go.id/doc/33/LAKIN%20BKHIT%20DIY%202024_%20with%20SP%20Jan.pdf#page=63",
-    "addressEn": "Jalan Kebun Raya, Rejowinangun, Yogyakarta City"
+    "addressEn": "Jalan Kebun Raya, Rejowinangun, Yogyakarta City",
+    "rating": {
+      "id": "4,5/5 · 47.299 ulasan Google Maps, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.5/5 · 47,299 Google Maps reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/134298/gembira-loka-zoo"
   },
   {
     "slug": "kotagede-royal-cemetery",
@@ -1187,7 +1287,12 @@
       "id": "Koperasi Noto Wono terlibat dalam pengelolaan wisata hutan di Puncak Becici.",
       "en": "The Noto Wono cooperative is involved in forest tourism management at Puncak Becici."
     },
-    "operatorSource": "https://etd.umy.ac.id/id/eprint/30383/4/Bab%20I.pdf#page=6"
+    "operatorSource": "https://etd.umy.ac.id/id/eprint/30383/4/Bab%20I.pdf#page=6",
+    "rating": {
+      "id": "4,6/5 · lebih dari 17.716 ulasan Google Maps, ditampilkan oleh Jogja Destinasi (data September 2026; diakses 8 Desember 2026).",
+      "en": "4.6/5 · more than 17,716 Google Maps reviews, displayed by Jogja Destinasi (September 2026 snapshot; accessed 8 December 2026)."
+    },
+    "ratingSource": "https://jogjadestinasi.com/wisata-bantul/puncak-becici/"
   },
   {
     "slug": "hutan-pinus-mangunan",
@@ -1226,7 +1331,12 @@
       "id": "Wisata Pinus Sari di RPH Mangunan dikembangkan melalui kemitraan Dinas Lingkungan Hidup dan Kehutanan DIY dengan Koperasi Noto Wono.",
       "en": "Pinus Sari in the Mangunan forest district was developed through a partnership between the Yogyakarta Environment and Forestry Office and the Noto Wono cooperative."
     },
-    "operatorSource": "https://etd.repository.ugm.ac.id/penelitian/detail/202969"
+    "operatorSource": "https://etd.repository.ugm.ac.id/penelitian/detail/202969",
+    "rating": {
+      "id": "4,6/5 · 27.339 ulasan Google Maps, ditampilkan oleh Konco Jogja (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 27,339 Google Maps reviews, displayed by Konco Jogja (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://koncojogja.com/wisata/hutan-pinus-mangunan"
   },
   {
     "slug": "bukit-bintang-patuk",
@@ -1261,7 +1371,12 @@
         ]
       }
     },
-    "addressEn": "Jogja–Wonosari road, Patuk, Gunungkidul"
+    "addressEn": "Jogja–Wonosari road, Patuk, Gunungkidul",
+    "rating": {
+      "id": "4,5/5 · 31.937 ulasan Google Maps, ditampilkan oleh Konco Jogja (diakses 8 Desember 2026).",
+      "en": "4.5/5 · 31,937 Google Maps reviews, displayed by Konco Jogja (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://koncojogja.com/wisata/bukit-bintang"
   },
   {
     "slug": "embung-nglanggeran",
@@ -1300,7 +1415,12 @@
       "id": "Pokdarwis Nglanggeran mengelola layanan antar-jemput menuju embung dari parkir terpadu.",
       "en": "The Nglanggeran tourism awareness group operates the shuttle to the reservoir from the central car park."
     },
-    "operatorSource": "https://yogyakarta.bpk.go.id/parkir-wisata-nglanggeran-gunungkidul-berbasis-danais-diresmikan-siap-layani-wisatawan/"
+    "operatorSource": "https://yogyakarta.bpk.go.id/parkir-wisata-nglanggeran-gunungkidul-berbasis-danais-diresmikan-siap-layani-wisatawan/",
+    "rating": {
+      "id": "4,6/5 · 6.309 ulasan Google Maps, ditampilkan oleh Konco Jogja (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 6,309 Google Maps reviews, displayed by Konco Jogja (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://koncojogja.com/hits-jogja/embung-nglanggeran"
   },
   {
     "slug": "jogja-national-museum",
@@ -1340,6 +1460,11 @@
       "en": "The Yogyakarta Seni Nusantara Foundation manages Jogja National Museum."
     },
     "operatorSource": "https://penghubung.acehprov.go.id/berita/kajian-pengelolaan-museum-tim-subbid-promosi-dan-pameran-kunjungi-tiga-museum-dengan-karakter-berbeda/",
-    "addressEn": "Jalan Prof. Ki Amri Yahya, Wirobrajan, Yogyakarta City"
+    "addressEn": "Jalan Prof. Ki Amri Yahya, Wirobrajan, Yogyakarta City",
+    "rating": {
+      "id": "4,7/5 · 8.839 ulasan Google Maps, ditampilkan oleh Konco Jogja (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 8,839 Google Maps reviews, displayed by Konco Jogja (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://koncojogja.com/hits-jogja/jogja-national-museum"
   }
 ]
