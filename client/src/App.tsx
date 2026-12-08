@@ -1,3 +1,15 @@
 import Kalasan from "./pages/Kalasan";
 import Home from "./pages/Home";
-export default function App(){const path=window.location.pathname;return /\/candi-kalasan\/?$/.test(path) ? <Kalasan lang={path.startsWith("/en/")?"en":"id"}/> : <Home initialLang={path.startsWith("/en/")?"en":"id"} initialPath={path}/>}
+import { AttractionPage, Nearby } from "./pages/Nearby";
+import { attractions, nearbyPath } from "./lib/attractions";
+
+export default function App() {
+  const path = window.location.pathname;
+  const lang = path.startsWith("/en/") ? "en" : "id";
+  const slug = path.replace(/^\/(?:en\/)?/, "").replace(/\/$/, "");
+  if (slug === "candi-kalasan") return <Kalasan lang={lang} />;
+  if (slug + "/" === nearbyPath) return <Nearby lang={lang} />;
+  const place = attractions.find(item => item.slug === slug);
+  if (place) return <AttractionPage place={place} lang={lang} />;
+  return <Home initialLang={lang} initialPath={path} />;
+}

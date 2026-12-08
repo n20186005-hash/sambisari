@@ -1,0 +1,806 @@
+[
+  {
+    "slug": "candi-kalasan",
+    "name": "Candi Kalasan",
+    "group": 0,
+    "address": "Kalibening, Tirtomartani, Kalasan, Sleman",
+    "mapName": "Candi Kalasan",
+    "image": "/candi-kalasan-fhikri-latifi.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Candi_Kalasan_Yogyakarta.jpg",
+    "source": "https://staging-dprd.jogjaprov.go.id/komisi-d-tinjau-penataan-lanskap-untuk-pelestarian-candi-kalasan/",
+    "copy": {
+      "id": {
+        "look": "Perhatikan relung, pahatan dan lapisan vajralepa pada bangunan Buddha di Kalibening.",
+        "arrival": "Dari Jalan Jogja–Solo, arahkan kendaraan ke Kalibening dan ikuti petunjuk masuk di lokasi.",
+        "photo": "Ambil tampak serong dari pelataran yang dibuka agar kaki, tubuh dan atap candi masuk satu bingkai."
+      },
+      "en": {
+        "look": "Look for niches, carvings and the vajralepa coating on this Buddhist temple in Kalibening.",
+        "arrival": "From the Jogja–Solo road, head towards Kalibening and follow entry directions on site.",
+        "photo": "Frame the base, body and roof together from an angle in the open visitor area."
+      }
+    },
+    "operator": {
+      "id": "Balai Pelestarian Kebudayaan Wilayah X (pelestarian situs)",
+      "en": "Balai Pelestarian Kebudayaan Region X (site conservation)"
+    },
+    "fees": {
+      "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp9.750, pelajar domestik Rp3.750, mancanegara Rp19.750.",
+      "en": "Sleman Regulation 92/2024 lists IDR 9,750 for domestic visitors, IDR 3,750 for domestic students and IDR 19,750 for international visitors, per person."
+    },
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4",
+    "rating": {
+      "id": "4,6/5 · 2.173 ulasan Google, ditampilkan oleh Wanderlog (diakses 8 Desember 2026).",
+      "en": "4.6/5 · 2,173 Google reviews, displayed by Wanderlog (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://wanderlog.com/place/details/134362/kalasan-temple"
+  },
+  {
+    "slug": "candi-sari",
+    "name": "Candi Sari",
+    "group": 0,
+    "address": "Bendan, Tirtomartani, Kalasan, Sleman",
+    "mapName": "Candi Sari",
+    "image": "/attractions/candi-sari.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ACandi_Sari.jpg",
+    "source": "https://www.indonesia.travel/id/id/destination/java/yogyakarta/yogyakarta---kalasan-temple",
+    "copy": {
+      "id": {
+        "look": "Amati dua deret jendela dan relung arca pada bangunan Buddha bertingkat yang dikaitkan dengan kegiatan para biksu.",
+        "arrival": "Masuk melalui jalan kampung Bendan dari koridor Jogja–Solo; lanjutkan ke Kalasan di sisi lain jalan utama.",
+        "photo": "Ambil sudut serong agar deret jendela depan dan samping terlihat bersamaan."
+      },
+      "en": {
+        "look": "Look for two tiers of windows and niches on this Buddhist building associated with monastic life.",
+        "arrival": "Approach through Bendan village from the Jogja–Solo corridor, then continue to Kalasan on the other side of the main road.",
+        "photo": "Shoot from an angle that captures the windows on both the front and side."
+      }
+    },
+    "fees": {
+      "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp9.750, pelajar domestik Rp3.750, mancanegara Rp19.750.",
+      "en": "Sleman Regulation 92/2024 lists IDR 9,750 for domestic visitors, IDR 3,750 for domestic students and IDR 19,750 for international visitors, per person."
+    },
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4"
+  },
+  {
+    "slug": "candi-kedulan",
+    "name": "Candi Kedulan",
+    "group": 0,
+    "address": "Kedulan, Tirtomartani, Kalasan, Sleman",
+    "mapName": "Candi Kedulan",
+    "image": "/attractions/candi-kedulan.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ACandi_Kedulan.JPG",
+    "source": "https://pariwisata.slemankab.go.id/2026/10/14/candi-kedulan/",
+    "copy": {
+      "id": {
+        "look": "Lihat candi induk dan bangunan pendamping yang dipugar setelah situs ditemukan di bawah lapisan endapan.",
+        "arrival": "Dari Tirtomartani, arahkan kendaraan ke Dusun Kedulan dan gunakan titik turun di kawasan candi.",
+        "photo": "Mulai dari tepi pelataran untuk memasukkan candi induk dan bangunan pendamping dalam satu bingkai."
+      },
+      "en": {
+        "look": "See the restored main temple and its companion shrines at a site uncovered beneath layers of sediment.",
+        "arrival": "From Tirtomartani, head into Kedulan village and choose a drop-off at the temple grounds.",
+        "photo": "Start at the edge of the court to frame the main temple and its companion shrines together."
+      }
+    },
+    "fees": {
+      "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp9.750, pelajar domestik Rp3.750, mancanegara Rp19.750.",
+      "en": "Sleman Regulation 92/2024 lists IDR 9,750 for domestic visitors, IDR 3,750 for domestic students and IDR 19,750 for international visitors, per person."
+    },
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4",
+    "photoNote": {
+      "id": "Foto arsip",
+      "en": "Archive photograph"
+    }
+  },
+  {
+    "slug": "candi-gebang",
+    "name": "Candi Gebang",
+    "group": 0,
+    "address": "Gebang, Wedomartani, Ngemplak, Sleman",
+    "mapName": "Candi Gebang",
+    "image": "/attractions/candi-gebang.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ACandi_Gebang.jpg",
+    "source": "https://pariwisata.slemankab.go.id/2026/10/14/candi-gebang/",
+    "copy": {
+      "id": {
+        "look": "Bangunannya kecil, dengan arca Ganesha pada relung belakang dan tanpa tangga yang menonjol di muka.",
+        "arrival": "Dekati lewat permukiman Gebang di Wedomartani; gunakan pin candi karena banyak jalan kecil di sekitar situs.",
+        "photo": "Potret dari halaman agar bentuk atap dan proporsi bangunan tetap terbaca."
+      },
+      "en": {
+        "look": "This compact temple has a Ganesha figure in the rear niche and no prominent front staircase.",
+        "arrival": "Approach through the Gebang neighbourhood in Wedomartani and use the temple pin to navigate the small streets.",
+        "photo": "Frame the building from the grounds to show its roof form and overall proportions."
+      }
+    },
+    "fees": {
+      "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp9.750, pelajar domestik Rp3.750, mancanegara Rp19.750.",
+      "en": "Sleman Regulation 92/2024 lists IDR 9,750 for domestic visitors, IDR 3,750 for domestic students and IDR 19,750 for international visitors, per person."
+    },
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4",
+    "photoNote": {
+      "id": "Foto arsip",
+      "en": "Archive photograph"
+    }
+  },
+  {
+    "slug": "prambanan",
+    "name": "Prambanan",
+    "group": 0,
+    "address": "Bokoharjo, Prambanan, Sleman",
+    "mapName": "Candi Prambanan",
+    "image": "/attractions/prambanan.webp",
+    "credit": "https://visitingjogja.jogjaprov.go.id/en/17563/prambanan-temple-exotic-hindu-temple-in-yogyakarta/",
+    "source": "https://ticket.borobudurpark.com/en/prambanan-temple/",
+    "copy": {
+      "id": {
+        "look": "Di pelataran utama, menara Siwa, Brahma, dan Wisnu menjulang di atas deretan candi wahana. Perhatikan panel Ramayana ketika jalur candi terbuka.",
+        "arrival": "Gunakan pintu pengunjung Taman Wisata Candi Prambanan dari Jalan Jogja–Solo; sisihkan waktu untuk berjalan dari gerbang.",
+        "photo": "Ambil foto dari pelataran luar untuk melihat susunan menara, lalu cari detail ukiran dari jalur yang dibuka."
+      },
+      "en": {
+        "look": "In the central court, the Shiva, Brahma and Vishnu towers rise above their companion shrines. Look for Ramayana panels when temple access is open.",
+        "arrival": "Use the Prambanan Temple Park visitor entrance off the Jogja–Solo road and allow time to walk from the gate.",
+        "photo": "Photograph from the outer court to show the towers together, then look for carving details from open paths."
+      }
+    },
+    "operator": {
+      "id": "InJourney Destination Management (tiket dan kunjungan)",
+      "en": "InJourney Destination Management (tickets and visitor access)"
+    },
+    "hours": {
+      "id": "Taman mulai buka pukul 06.30 WIB setiap hari; cek jam akses halaman candi pada tiket.",
+      "en": "The park opens at 06:30 WIB daily. Check the ticket for access times to the temple court."
+    }
+  },
+  {
+    "slug": "ratu-boko",
+    "name": "Ratu Boko",
+    "group": 0,
+    "address": "Bokoharjo dan Sambirejo, Prambanan, Sleman",
+    "mapName": "Ratu Boko",
+    "image": "/attractions/ratu-boko.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ARatu_Boko.jpg",
+    "source": "https://ticket.borobudurpark.com/en/ratu-boko-palace/",
+    "copy": {
+      "id": {
+        "look": "Gerbang bertingkat, teras dan sisa kolam membantu membaca tata ruang kompleks di punggung bukit.",
+        "arrival": "Pilih pintu Ratu Boko untuk kendaraan; perjalanan ke sini terpisah dari pintu masuk Prambanan.",
+        "photo": "Bingkai lapisan gerbang dari jalur pendekatan dan sisakan ruang di atasnya saat cahaya sore bagus."
+      },
+      "en": {
+        "look": "Stepped gateways, terraces and pool remains reveal the layout of the hilltop complex.",
+        "arrival": "Set Ratu Boko as the vehicle destination. Its entrance is separate from Prambanan’s.",
+        "photo": "Frame the successive gateways from the approach path and leave room above them in good afternoon light."
+      }
+    },
+    "operator": {
+      "id": "InJourney Destination Management (tiket dan kunjungan)",
+      "en": "InJourney Destination Management (tickets and visitor access)"
+    },
+    "hours": {
+      "id": "Mulai pukul 07.00 WIB setiap hari sesuai halaman tiket.",
+      "en": "From 07:00 WIB daily according to the ticket page."
+    }
+  },
+  {
+    "slug": "candi-ijo",
+    "name": "Candi Ijo",
+    "group": 0,
+    "address": "Groyokan, Sambirejo, Prambanan, Sleman",
+    "mapName": "Candi Ijo",
+    "image": "/attractions/candi-ijo.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ACandi_Ijo_from_Candi_Perwara.jpg",
+    "source": "https://prambanan.slemankab.go.id/pariwisata/candi-ijo/",
+    "copy": {
+      "id": {
+        "look": "Teras-teras di lereng membawa pengunjung ke candi induk dan tiga candi pendamping di bagian atas.",
+        "arrival": "Atur kendaraan menuju Groyokan. Gabungkan dengan Tebing Breksi sebagai pemberhentian terpisah di Sambirejo.",
+        "photo": "Dari tepi pelataran atas, pakai sudut lebar untuk menunjukkan candi dan lanskap bukit."
+      },
+      "en": {
+        "look": "Hillside terraces lead to the main temple and three companion shrines at the top.",
+        "arrival": "Arrange transport to Groyokan. Pair it with a separate stop at Tebing Breksi in Sambirejo.",
+        "photo": "From the upper court, use a wide angle to show the temple in its hillside setting."
+      }
+    },
+    "fees": {
+      "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp14.750, pelajar domestik Rp4.750, mancanegara Rp19.750.",
+      "en": "Sleman Regulation 92/2024 lists IDR 14,750 for domestic visitors, IDR 4,750 for domestic students and IDR 19,750 for international visitors, per person."
+    },
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4"
+  },
+  {
+    "slug": "candi-barong",
+    "name": "Candi Barong",
+    "group": 0,
+    "address": "Candisari, Sambirejo, Prambanan, Sleman",
+    "mapName": "Candi Barong",
+    "image": "/attractions/candi-barong.webp",
+    "credit": "https://visitingjogja.jogjaprov.go.id/26417/candi-barong-menelisik-sejarah-hingga-berburu-sunset-yang-indah/",
+    "source": "https://prambanan.slemankab.go.id/candi-barong/",
+    "copy": {
+      "id": {
+        "look": "Dua bangunan utama berdiri di teras tertinggi. Hiasan kala dan makara memberi alasan untuk berhenti dan melihat relung lebih dekat.",
+        "arrival": "Arahkan kendaraan ke Dusun Candisari dan pilih pin Candi Barong untuk mendekati teras dari jalur masuknya.",
+        "photo": "Bingkai dua candi bersama dari teras yang lebih rendah untuk memperlihatkan susunan bertingkat."
+      },
+      "en": {
+        "look": "Two main shrines stand on the highest terrace. The kala and makara ornaments reward a closer look at the niches.",
+        "arrival": "Head into Candisari and select the Candi Barong pin to approach via its entrance path.",
+        "photo": "Frame the two shrines together from a lower terrace to show the stepped layout."
+      }
+    },
+    "fees": {
+      "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp9.750, pelajar domestik Rp3.750, mancanegara Rp19.750.",
+      "en": "Sleman Regulation 92/2024 lists IDR 9,750 for domestic visitors, IDR 3,750 for domestic students and IDR 19,750 for international visitors, per person."
+    },
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4"
+  },
+  {
+    "slug": "candi-banyunibo",
+    "name": "Candi Banyunibo",
+    "group": 0,
+    "address": "Cepit, Bokoharjo, Prambanan, Sleman",
+    "mapName": "Candi Banyunibo",
+    "image": "/attractions/candi-banyunibo.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ACandi_Banyunibo_Yogyakarta.jpg",
+    "source": "https://budaya.data.kemdikbud.go.id/cagarbudaya/objek/KB000071",
+    "copy": {
+      "id": {
+        "look": "Candi Buddha ini berdiri di lahan rendah di kaki perbukitan. Perhatikan tangga masuk dan relung luar pada dinding candi.",
+        "arrival": "Tuju Dusun Cepit melalui jalan desa. Jika melanjutkan ke Ratu Boko, gunakan kendaraan menuju pintu bukit.",
+        "photo": "Gunakan halaman depan untuk memperlihatkan bangunan dan latar perbukitan."
+      },
+      "en": {
+        "look": "This Buddhist temple stands on low ground at the foot of the hills. Look at the entrance stairs and exterior niches.",
+        "arrival": "Take the village road to Cepit. For Ratu Boko afterward, take a vehicle to the hilltop entrance.",
+        "photo": "Use the front grounds to frame the building against the hills."
+      }
+    },
+    "fees": {
+      "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp9.750, pelajar domestik Rp3.750, mancanegara Rp19.750.",
+      "en": "Sleman Regulation 92/2024 lists IDR 9,750 for domestic visitors, IDR 3,750 for domestic students and IDR 19,750 for international visitors, per person."
+    },
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4"
+  },
+  {
+    "slug": "candi-abang",
+    "name": "Candi Abang",
+    "group": 0,
+    "address": "Blambangan, Jogotirto, Berbah, Sleman",
+    "mapName": "Candi Abang",
+    "image": "/attractions/candi-abang.webp",
+    "credit": "https://jogjacagar.jogjaprov.go.id/detail/2979/situs-candi-abang",
+    "source": "https://jogjacagar.jogjaprov.go.id/detail/2979/situs-candi-abang",
+    "copy": {
+      "id": {
+        "look": "Gundukan di puncak menyimpan sisa bata merah. Bentuk situs lebih mudah dipahami setelah melihat puncak dan lerengnya dari jalur.",
+        "arrival": "Tuju Blambangan di Jogotirto dan sisakan waktu untuk berjalan menanjak menuju gundukan.",
+        "photo": "Potret dari jalur dengan cahaya menyamping agar bentuk gundukan tampak jelas."
+      },
+      "en": {
+        "look": "The summit mound contains red brick remains. See the top and its slopes from the path to understand the shape of the site.",
+        "arrival": "Head to Blambangan in Jogotirto and allow time for the uphill walk to the mound.",
+        "photo": "Shoot from the path in side light to show the mound’s shape."
+      }
+    }
+  },
+  {
+    "slug": "lava-bantal-berbah",
+    "name": "Lava Bantal Berbah",
+    "group": 0,
+    "address": "Watuadeg, Jogotirto, Berbah, Sleman",
+    "mapName": "Lava Bantal Berbah",
+    "image": "/attractions/lava-bantal-berbah.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ALAVA_BANTAL_%28PILLOW_STRUCTURE%29_BERBAH.jpg",
+    "source": "https://geoparkjogja.jogjaprov.go.id/geosites/lava-bantal-berbah",
+    "copy": {
+      "id": {
+        "look": "Bentukan lava membulat di tepi Sungai Opak merekam pendinginan lava yang bersentuhan dengan air.",
+        "arrival": "Pilih pin Lava Bantal di Watuadeg; dari area masuk, dekati singkapan melalui jalur pengunjung.",
+        "photo": "Gunakan zoom dari titik stabil untuk menangkap pola membulat tanpa turun ke aliran sungai."
+      },
+      "en": {
+        "look": "Rounded lava forms beside the Opak River record lava cooling in contact with water.",
+        "arrival": "Use the Lava Bantal pin in Watuadeg and approach the outcrop from the entrance along the visitor path.",
+        "photo": "Zoom from stable ground to capture rounded shapes without going down into the river."
+      }
+    }
+  },
+  {
+    "slug": "tebing-breksi",
+    "name": "Tebing Breksi",
+    "group": 0,
+    "address": "Sambirejo, Prambanan, Sleman",
+    "mapName": "Tebing Breksi",
+    "image": "/attractions/tebing-breksi.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ATebing_Breksi_Yogyakarta.jpg",
+    "source": "https://jadesta.kemenpar.go.id/atraksi/taman_tebing_breksi",
+    "copy": {
+      "id": {
+        "look": "Bekas tambang ini memperlihatkan lapisan batu dan relief pahatan pada dinding tebing. Tangga membawa pengunjung ke pandangan yang lebih terbuka.",
+        "arrival": "Arahkan kendaraan ke pintu Taman Tebing Breksi di Sambirejo; lanjutkan ke Candi Ijo dengan kendaraan bila keduanya masuk rute.",
+        "photo": "Potret relief dari bawah; gunakan sudut lebar dari pelataran atas ketika akses dibuka."
+      },
+      "en": {
+        "look": "This former quarry exposes rock layers and carved reliefs on the cliff face. Steps lead to wider views.",
+        "arrival": "Head to the Taman Tebing Breksi entrance in Sambirejo and continue to Candi Ijo by vehicle if visiting both.",
+        "photo": "Photograph the reliefs from below, then use a wide angle from the upper terrace when open."
+      }
+    }
+  },
+  {
+    "slug": "candi-plaosan",
+    "name": "Candi Plaosan",
+    "group": 0,
+    "address": "Bugisan, Prambanan, Klaten, Jawa Tengah",
+    "mapName": "Candi Plaosan",
+    "image": "/attractions/candi-plaosan.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3APlaosan_Lor.JPG",
+    "source": "https://www.indonesia.travel/gb/en/destination/java/central-java/candi-plaosan",
+    "copy": {
+      "id": {
+        "look": "Di Plaosan Lor, dua candi induk berdiri di antara barisan bangunan pendamping. Perhatikan simetri dan perubahan dari halaman luar ke bangunan utama.",
+        "arrival": "Masukkan Plaosan Lor atau Candi Plaosan di Bugisan sebagai tujuan dari Prambanan; situs berada di sisi Klaten.",
+        "photo": "Ambil gambar dua candi induk dari pelataran agar jarak dan simetrinya terlihat."
+      },
+      "en": {
+        "look": "At Plaosan Lor, twin main temples stand among rows of smaller structures. Notice the symmetry and the transition from the outer grounds to the main buildings.",
+        "arrival": "From Prambanan, set Plaosan Lor or Candi Plaosan in Bugisan as your destination. The site is on the Klaten side.",
+        "photo": "Frame both main temples from the court to show their spacing and symmetry."
+      }
+    }
+  },
+  {
+    "slug": "candi-sojiwan",
+    "name": "Candi Sojiwan",
+    "group": 0,
+    "address": "Kebon Dalem Kidul, Prambanan, Klaten, Jawa Tengah",
+    "mapName": "Candi Sojiwan",
+    "image": "/attractions/candi-sojiwan.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ACandi_Sojiwan_Buddhist_temple.jpg",
+    "source": "https://visitingjogja.jogjaprov.go.id/8264/candi-sojiwan-kecamatan-prambanan/",
+    "copy": {
+      "id": {
+        "look": "Panel cerita binatang pada kaki candi Buddha ini mudah terlewat. Lihat bagian bawah bangunan sebelum mengangkat pandangan ke atap.",
+        "arrival": "Tuju Kebon Dalem Kidul di Klaten; gunakan pin Candi Sojiwan untuk mencapai halaman situs dari jalan desa.",
+        "photo": "Coba foto frontal seluruh candi, lalu detail relief dari batas jalan pengunjung."
+      },
+      "en": {
+        "look": "The animal-story panels at the base of this Buddhist temple are easy to miss. Look low before turning your attention to the roof.",
+        "arrival": "Head to Kebon Dalem Kidul in Klaten and use the Candi Sojiwan pin to reach the grounds via the village road.",
+        "photo": "Try a full frontal view, then photograph relief details from the visitor path."
+      }
+    }
+  },
+  {
+    "slug": "candi-kimpulan",
+    "name": "Candi Kimpulan",
+    "group": 0,
+    "address": "Kampus Terpadu UII, Jalan Kaliurang, Sleman",
+    "mapName": "Candi Kimpulan",
+    "image": "/attractions/candi-kimpulan.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ACandi_Kimpulan_di_Sleman.jpg",
+    "source": "https://jogjacagar.jogjaprov.go.id/detail/3937/candi-kimpulan",
+    "copy": {
+      "id": {
+        "look": "Situs di lingkungan perpustakaan UII ini memperlihatkan susunan batu candi Hindu yang ditemukan dalam pembangunan kampus.",
+        "arrival": "Tuju Kampus Terpadu Universitas Islam Indonesia di Jalan Kaliurang dan ikuti petunjuk perpustakaan serta prosedur tamu.",
+        "photo": "Dari batas area yang diizinkan, bingkai struktur candi bersama lantai dan dinding bangunan kampus."
+      },
+      "en": {
+        "look": "This site at the UII library shows the stone layout of a Hindu temple uncovered during campus construction.",
+        "arrival": "Head to the Universitas Islam Indonesia campus on Jalan Kaliurang and follow library signs and visitor procedures.",
+        "photo": "From the permitted visitor area, frame the temple remains with the surrounding campus architecture."
+      }
+    }
+  },
+  {
+    "slug": "candi-gampingan",
+    "name": "Candi Gampingan",
+    "group": 0,
+    "address": "Gampingan, Sitimulyo, Piyungan, Bantul",
+    "mapName": "Candi Gampingan",
+    "image": "/attractions/candi-gampingan.webp",
+    "credit": "https://jogjacagar.jogjaprov.go.id/detail/521/candi-gampingan",
+    "source": "https://jogjacagar.jogjaprov.go.id/detail/521/candi-gampingan",
+    "copy": {
+      "id": {
+        "look": "Bagian kaki bangunan yang tersisa menyimpan relief binatang, termasuk burung. Luangkan waktu untuk membaca panel rendah dari dekat jalur.",
+        "arrival": "Tuju Dusun Gampingan di Sitimulyo, Piyungan; pilih pin situs agar tidak menuju kawasan Gamping di Sleman.",
+        "photo": "Ambil detail pahatan dengan cahaya menyamping untuk memperjelas garis pada batu."
+      },
+      "en": {
+        "look": "The surviving base carries animal reliefs, including birds. Allow time to examine those low panels from the path.",
+        "arrival": "Head to Gampingan hamlet in Sitimulyo, Piyungan, and use the site pin to avoid being routed to Gamping in Sleman.",
+        "photo": "Use side light to bring out the lines of the carvings."
+      }
+    }
+  },
+  {
+    "slug": "museum-dirgantara-mandala",
+    "name": "Museum Dirgantara Mandala",
+    "group": 1,
+    "address": "Kompleks Lanud Adisutjipto, Banguntapan, Bantul",
+    "mapName": "Museum Dirgantara Mandala",
+    "image": "/attractions/museum-dirgantara-mandala.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3AMuseum_Pusat_TNI_AU_Dirgantara_Mandala.jpg",
+    "source": "https://petapotensi.bantulkab.go.id/potensi-detail/museum-dirgantara-mandala",
+    "copy": {
+      "id": {
+        "look": "Deretan pesawat dan koleksi sejarah TNI Angkatan Udara membantu mengikuti perkembangan penerbangan militer Indonesia.",
+        "arrival": "Masukkan nama museum sebagai tujuan; ikuti petunjuk akses tamu di kompleks pangkalan dan siapkan identitas.",
+        "photo": "Jika diizinkan, ambil gambar dari sudut depan pesawat agar sayap dan badan terbaca bersama."
+      },
+      "en": {
+        "look": "Rows of aircraft and Indonesian Air Force collections trace the history of military aviation in Indonesia.",
+        "arrival": "Set the museum as your destination, follow visitor directions at the air base and carry identification.",
+        "photo": "Where photography is permitted, frame the aircraft from a front angle to show both wings and fuselage."
+      }
+    },
+    "operator": {
+      "id": "Tentara Nasional Indonesia Angkatan Udara",
+      "en": "Indonesian Air Force"
+    }
+  },
+  {
+    "slug": "museum-affandi",
+    "name": "Museum Affandi",
+    "group": 1,
+    "address": "Jalan Laksda Adisucipto 167, Yogyakarta",
+    "mapName": "Museum Affandi",
+    "image": "/attractions/museum-affandi.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File:Koleksi_Lukisan_Museum_Affandi.jpg",
+    "source": "https://www.affandi.org/en/visit/",
+    "copy": {
+      "id": {
+        "look": "Lihat sapuan ekspresif dalam lukisan Affandi dan bentuk atap galeri yang menjadi bagian dari pengalaman museum.",
+        "arrival": "Gunakan alamat di Jalan Laksda Adisucipto; rencanakan museum sebagai pemberhentian antara pusat kota dan Kalasan.",
+        "photo": "Mulai dari arsitektur luar, lalu ikuti ketentuan galeri sebelum memotret koleksi."
+      },
+      "en": {
+        "look": "Look for Affandi’s expressive brushwork and the distinctive gallery roof that is part of the museum experience.",
+        "arrival": "Use the Jalan Laksda Adisucipto address and make the museum a stop between the city centre and Kalasan.",
+        "photo": "Start with the exterior architecture and check gallery rules before photographing collections."
+      }
+    },
+    "operator": {
+      "id": "Yayasan Affandi",
+      "en": "Affandi Foundation"
+    }
+  },
+  {
+    "slug": "museum-ullen-sentalu",
+    "name": "Museum Ullen Sentalu",
+    "group": 2,
+    "address": "Kaliurang, Hargobinangun, Pakem, Sleman",
+    "mapName": "Museum Ullen Sentalu",
+    "image": "/attractions/museum-ullen-sentalu.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3AUllen_Sentalu.jpg",
+    "source": "https://museum.kemenbud.go.id/museum/profile/museum%2Bullen%2Bsentalu",
+    "copy": {
+      "id": {
+        "look": "Tur memperkenalkan budaya keraton Jawa lewat busana, foto dan cerita keluarga kerajaan, di bangunan yang mengikuti kontur Kaliurang.",
+        "arrival": "Naik kendaraan melalui Jalan Kaliurang dan pilih pintu museum. Cek pilihan tur dan slot sebelum berangkat.",
+        "photo": "Gunakan area luar yang ditunjuk untuk foto dan ikuti aturan pemandu di ruang koleksi."
+      },
+      "en": {
+        "look": "Tours introduce Javanese court culture through clothing, photographs and royal family stories in buildings set into Kaliurang’s terrain.",
+        "arrival": "Travel up Jalan Kaliurang to the museum entrance. Check tour options and slots before setting out.",
+        "photo": "Use designated outdoor photo areas and follow the guide’s rules inside the collections."
+      }
+    },
+    "operator": {
+      "id": "Yayasan Ulating Blencong",
+      "en": "Ulating Blencong Foundation"
+    }
+  },
+  {
+    "slug": "museum-gunung-merapi",
+    "name": "Museum Gunung Merapi",
+    "group": 2,
+    "address": "Banteng, Hargobinangun, Pakem, Sleman",
+    "mapName": "Museum Gunungapi Merapi",
+    "image": "/attractions/museum-gunung-merapi.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3AMuseum_Gunungapi_Merapi.jpg",
+    "source": "https://mgm.slemankab.go.id/harga-tiket/",
+    "copy": {
+      "id": {
+        "look": "Model gunung dan pameran kegunungapian memberi konteks untuk memahami Merapi sebelum melihat lanskap lerengnya.",
+        "arrival": "Gunakan pin Museum Gunungapi Merapi di Pakem saat naik dari kota; jadwalkan terpisah dari titik keberangkatan jip.",
+        "photo": "Bingkai bentuk luar museum dari halaman; ikuti rambu sebelum memotret ruang pamer."
+      },
+      "en": {
+        "look": "Volcano models and geology exhibits put Merapi in context before you explore its foothills.",
+        "arrival": "Use the Museum Gunungapi Merapi pin in Pakem when coming from the city and plan it separately from jeep departure points.",
+        "photo": "Frame the museum’s exterior from the grounds and check signage before photographing displays."
+      }
+    },
+    "operator": {
+      "id": "Pemerintah Kabupaten Sleman",
+      "en": "Sleman Regency Government"
+    },
+    "hours": {
+      "id": "Selasa–Minggu 08.00–15.30; Jumat sampai 14.30; Senin tutup.",
+      "en": "Tuesday–Sunday 08:00–15:30; Friday closes at 14:30; closed Monday."
+    },
+    "fees": {
+      "id": "Rp5.000 untuk pengunjung domestik dan Rp10.000 untuk wisatawan mancanegara. Ruang audiovisual memerlukan tiket terpisah.",
+      "en": "Rp5,000 for domestic visitors and Rp10,000 for international visitors. The audiovisual room requires a separate ticket."
+    }
+  },
+  {
+    "slug": "taman-sari-yogyakarta",
+    "name": "Taman Sari Yogyakarta",
+    "group": 1,
+    "address": "Patehan, Kraton, Kota Yogyakarta",
+    "mapName": "Taman Sari Yogyakarta",
+    "image": "/attractions/taman-sari-yogyakarta.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ATaman_Sari_Yogyakarta.jpg",
+    "source": "https://jadesta.kemenpar.go.id/desa/taman_sari_1",
+    "copy": {
+      "id": {
+        "look": "Pelataran Umbul Binangun memperlihatkan kolam, tembok dan menara yang membentuk bekas taman air kerajaan.",
+        "arrival": "Tuju pintu Taman Sari di Patehan. Dari kawasan Kraton, lanjutkan melalui jalan kampung ke pintu tiket.",
+        "photo": "Gunakan sumbu kolam untuk komposisi simetris dan tunggu jalur kosong agar tidak menghalangi pengunjung."
+      },
+      "en": {
+        "look": "The Umbul Binangun court brings together the pools, walls and tower of the former royal water garden.",
+        "arrival": "Head to the Taman Sari entrance in Patehan. From the Kraton area, follow neighbourhood streets to the ticket entrance.",
+        "photo": "Use the pool axis for a symmetrical composition and wait for the path to clear so others can pass."
+      }
+    }
+  },
+  {
+    "slug": "kraton-yogyakarta",
+    "name": "Kraton Yogyakarta",
+    "group": 1,
+    "address": "Kompleks Keraton, Kota Yogyakarta",
+    "mapName": "Keraton Ngayogyakarta Hadiningrat",
+    "image": "/attractions/kraton-yogyakarta.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ABangsal_Pagelaran_of_the_Kraton_of_Yogyakarta.jpg",
+    "source": "https://www.indonesia.travel/us/en/destination/java/yogyakarta/the-kraton",
+    "copy": {
+      "id": {
+        "look": "Bangsal, halaman dan koleksi keraton memperlihatkan cara ruang upacara dan kehidupan resmi Sultan ditata.",
+        "arrival": "Tentukan bagian keraton yang ingin dikunjungi sebelum memilih pintu. Bangsal Pagelaran berada di sisi Alun-Alun Utara.",
+        "photo": "Bingkai bentang tiang dan atap dari area yang diizinkan; periksa aturan foto pada ruang pamer."
+      },
+      "en": {
+        "look": "Pavilions, courtyards and palace collections show how ceremonial space and the Sultan’s formal life are organised.",
+        "arrival": "Choose the part of the palace you want to visit before selecting an entrance. Bangsal Pagelaran faces the northern square.",
+        "photo": "Frame pavilion roofs and columns from approved areas and check photography rules in exhibition rooms."
+      }
+    }
+  },
+  {
+    "slug": "benteng-vredeburg",
+    "name": "Benteng Vredeburg",
+    "group": 1,
+    "address": "Jalan Margo Mulyo, Ngupasan, Kota Yogyakarta",
+    "mapName": "Museum Benteng Vredeburg",
+    "image": "/attractions/benteng-vredeburg.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3AMuseum_Benteng_Vredeburg.jpg",
+    "source": "https://iha.kemenbud.go.id/portfolio/museum-benteng-vredeburg/",
+    "copy": {
+      "id": {
+        "look": "Bangunan benteng kolonial kini menampung diorama sejarah Indonesia. Gunakan halaman sebagai jeda di antara ruang pamer.",
+        "arrival": "Datang dari ujung selatan Malioboro; museum berada di koridor pejalan kaki di dekat Pasar Beringharjo.",
+        "photo": "Ambil foto lurus melalui gerbang atau tunjukkan susunan bangunan dari halaman."
+      },
+      "en": {
+        "look": "The colonial fort now houses dioramas of Indonesian history. Use the courtyard as a break between galleries.",
+        "arrival": "Approach from the south end of Malioboro, near Beringharjo Market on the pedestrian corridor.",
+        "photo": "Shoot straight through the gateway or show the arrangement of buildings from the courtyard."
+      }
+    },
+    "operator": {
+      "id": "Indonesian Heritage Agency",
+      "en": "Indonesian Heritage Agency"
+    }
+  },
+  {
+    "slug": "pasar-beringharjo",
+    "name": "Pasar Beringharjo",
+    "group": 1,
+    "address": "Jalan Margo Mulyo, Ngupasan, Kota Yogyakarta",
+    "mapName": "Pasar Beringharjo",
+    "image": "/attractions/pasar-beringharjo.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3APasar_Beringharjo_Yogyakarta.jpg",
+    "source": "https://perdagangan.jogjakota.go.id/page/index/profil-pasar-yogyakarta",
+    "copy": {
+      "id": {
+        "look": "Lorong batik dekat muka pasar cocok untuk membandingkan kain; lebih jauh ke dalam, jelajahi bahan makanan dan rempah.",
+        "arrival": "Masuk dari koridor Malioboro–Margo Mulyo. Sepakati lokasi jemput di tepi jalan yang bisa dicapai kendaraan.",
+        "photo": "Foto fasad dari ruang pejalan kaki dan minta izin sebelum memotret pedagang atau dagangan dari dekat."
+      },
+      "en": {
+        "look": "Start with the batik aisles near the front to compare fabrics, then explore food ingredients and spices farther inside.",
+        "arrival": "Enter from the Malioboro–Margo Mulyo corridor and pick a vehicle-accessible meeting point for pickup.",
+        "photo": "Photograph the facade from the pavement and ask before taking close-ups of vendors or their wares."
+      }
+    },
+    "operator": {
+      "id": "Dinas Perdagangan Kota Yogyakarta",
+      "en": "Yogyakarta City Trade Office"
+    }
+  },
+  {
+    "slug": "tugu-yogyakarta",
+    "name": "Tugu Yogyakarta",
+    "group": 1,
+    "address": "Persimpangan Jalan Jenderal Sudirman dan Jalan Margo Utomo, Kota Yogyakarta",
+    "mapName": "Tugu Pal Putih",
+    "image": "/attractions/tugu-yogyakarta.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ATugu_Jogja.jpg",
+    "source": "https://budaya.data.kemdikbud.go.id/cagarbudaya/objek/KB000109",
+    "copy": {
+      "id": {
+        "look": "Tugu Pal Putih berdiri di tengah simpang dan menjadi penanda sumbu kota. Amati proporsinya dari trotoar di sekelilingnya.",
+        "arrival": "Turun di sisi jalan yang memiliki trotoar dan gunakan penyeberangan yang tersedia untuk berganti sudut.",
+        "photo": "Gunakan zoom dari trotoar saat cahaya senja; jangan berdiri di pulau tengah atau jalur lalu lintas."
+      },
+      "en": {
+        "look": "The white Tugu Pal Putih marks the city axis at a crossroads. Look at its proportions from the surrounding pavements.",
+        "arrival": "Get out on a side with a pavement and use designated crossings to change viewpoints.",
+        "photo": "Zoom from the pavement at dusk and stay out of the central island and traffic lanes."
+      }
+    }
+  },
+  {
+    "slug": "gembira-loka-zoo",
+    "name": "Gembira Loka Zoo",
+    "group": 1,
+    "address": "Jalan Kebun Raya, Rejowinangun, Kota Yogyakarta",
+    "mapName": "Gembira Loka Zoo",
+    "image": "/attractions/gembira-loka-zoo.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3AGembira_Loka_Zoo_in_Yogyakarta.jpg",
+    "source": "https://visitingjogja.jogjaprov.go.id/32937/gembira-loka-zoo/",
+    "copy": {
+      "id": {
+        "look": "Gunakan peta kebun binatang untuk memilih zona satwa sebelum memulai jalur. Sisihkan jeda di antara bagian yang berjauhan.",
+        "arrival": "Masukkan pintu masuk Gembira Loka Zoo sebagai tujuan karena nama kawasan dapat menempatkan pin di tengah kompleks.",
+        "photo": "Ambil foto dari jalur pengunjung tanpa lampu kilat di dekat satwa dan jaga jarak dari pagar."
+      },
+      "en": {
+        "look": "Use the zoo map to choose animal zones before setting out and allow breaks between widely spaced sections.",
+        "arrival": "Set the Gembira Loka Zoo entrance as your destination because a general pin can take you to the middle of the grounds.",
+        "photo": "Photograph from visitor paths without flash near animals and keep clear of barriers."
+      }
+    }
+  },
+  {
+    "slug": "kotagede-royal-cemetery",
+    "name": "Kotagede Royal Cemetery",
+    "group": 1,
+    "address": "Jagalan, Banguntapan, Bantul",
+    "mapName": "Makam Raja Mataram Kotagede",
+    "image": "/attractions/kotagede-royal-cemetery.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3AMakam_Raja_Mataram_Kotagede.jpg",
+    "source": "https://jogja-indonesia.jogjakota.go.id/wonder-wander/tourist-favorite/Z_iNa108I7OqeauIT75PZGuYuXybxspFKvS4hIi5",
+    "copy": {
+      "id": {
+        "look": "Kompleks makam penguasa Mataram awal memiliki rangkaian gerbang dan halaman berlapis. Bagian dalam tunduk pada tata cara ziarah.",
+        "arrival": "Tuju kompleks Makam Raja Mataram di Jagalan; berjalanlah dari titik turun agar tidak menghalangi gang sekitar masjid.",
+        "photo": "Batasi foto pada halaman dan gerbang yang diizinkan, lalu ikuti arahan penjaga makam."
+      },
+      "en": {
+        "look": "The burial complex of early Mataram rulers has successive gateways and courtyards. The inner area follows pilgrimage customs.",
+        "arrival": "Head to the Makam Raja Mataram complex in Jagalan and walk from the drop-off to keep lanes around the mosque clear.",
+        "photo": "Limit photographs to permitted courtyards and gates and follow the custodians’ directions."
+      }
+    }
+  },
+  {
+    "slug": "puncak-becici",
+    "name": "Puncak Becici",
+    "group": 3,
+    "address": "Muntuk, Dlingo, Bantul",
+    "mapName": "Puncak Becici",
+    "image": "/attractions/puncak-becici.webp",
+    "credit": "https://visitingjogja.jogjaprov.go.id/12564/puncak-becici/",
+    "source": "https://sisparnas.kemenpar.go.id/p/20414",
+    "copy": {
+      "id": {
+        "look": "Hutan pinus membuka pandangan ke perbukitan di titik pandang. Jalur dari area masuk memberi suasana yang berbeda dari pelataran terbuka.",
+        "arrival": "Gunakan pin Puncak Becici di Muntuk, lalu ikuti jalur resmi dari area parkir.",
+        "photo": "Pakai batang pinus sebagai bingkai dari jalur; dekat tepi, gunakan hanya titik pandang berpagar yang terbuka."
+      },
+      "en": {
+        "look": "Pines give way to views across the hills at the lookout. The walk in feels quite different from the open viewing area.",
+        "arrival": "Use the Puncak Becici pin in Muntuk and follow the marked path from the parking area.",
+        "photo": "Use pine trunks to frame the view from the path and stick to open, protected viewpoints near edges."
+      }
+    }
+  },
+  {
+    "slug": "hutan-pinus-mangunan",
+    "name": "Hutan Pinus Mangunan",
+    "group": 3,
+    "address": "Mangunan, Dlingo, Bantul",
+    "mapName": "Hutan Pinus Mangunan",
+    "image": "/attractions/hutan-pinus-mangunan.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3AHutan_Pinus_Mangunan_Yogyakarta.jpg",
+    "source": "https://visitingjogja.jogjaprov.go.id/25902/hutan-pinus-mangunan-pesona-alam-yang-indahnya-keterlaluan/",
+    "copy": {
+      "id": {
+        "look": "Barisan batang pinus dan cahaya tersaring menjadi daya tarik utama. Berjalan pelan untuk melihat perubahan cahaya di antara tajuk.",
+        "arrival": "Cari Hutan Pinus Mangunan di Dlingo; gunakan nama lengkap untuk membedakannya dari kebun buah dan hutan pinus lain.",
+        "photo": "Ambil foto sejajar deretan batang dari jalur tanpa menginjak tumbuhan bawah."
+      },
+      "en": {
+        "look": "Parallel pine trunks and filtered light are the main draw. Walk slowly to see how the light changes under the canopy.",
+        "arrival": "Search for Hutan Pinus Mangunan in Dlingo by its full name to distinguish it from the fruit garden and other pine forests.",
+        "photo": "Photograph along the rows of trunks from the path without stepping on undergrowth."
+      }
+    }
+  },
+  {
+    "slug": "bukit-bintang-patuk",
+    "name": "Bukit Bintang Patuk",
+    "group": 3,
+    "address": "Koridor Jalan Jogja–Wonosari, Patuk, Gunungkidul",
+    "mapName": "Bukit Bintang Patuk",
+    "image": "/attractions/bukit-bintang-patuk.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ADaytime_view_of_the_road_near_Bukit_Bintang%2C_Patuk%2C_Gunungkidul_%281%29.jpg",
+    "source": "https://visitingjogja.jogjaprov.go.id/en/17548/bukit-bintang-patuk/",
+    "copy": {
+      "id": {
+        "look": "Titik pandang di lereng Patuk menghadap dataran Yogyakarta; lampu kota mulai terlihat saat langit meredup.",
+        "arrival": "Dekati lewat Jalan Jogja–Wonosari dan pilih tempat berhenti yang memiliki akses parkir di luar lajur utama.",
+        "photo": "Ambil foto dari teras pandang yang aman dan gunakan penopang kecil untuk pemotretan senja."
+      },
+      "en": {
+        "look": "This lookout on the slopes of Patuk faces the Yogyakarta plain, with city lights appearing as the sky darkens.",
+        "arrival": "Approach along the Jogja–Wonosari road and choose a stop that offers parking off the main carriageway.",
+        "photo": "Shoot from a safe viewing terrace and use a small support for dusk exposures."
+      }
+    }
+  },
+  {
+    "slug": "embung-nglanggeran",
+    "name": "Embung Nglanggeran",
+    "group": 3,
+    "address": "Nglanggeran, Patuk, Gunungkidul",
+    "mapName": "Embung Nglanggeran",
+    "image": "/attractions/embung-nglanggeran.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3ABukit_purba_dibalik_embung_nglanggeran.jpg",
+    "source": "https://sisparnas.kemenpar.go.id/p/24724",
+    "copy": {
+      "id": {
+        "look": "Waduk di atas bukit ini mempertemukan pantulan air dengan siluet tebing gunung api purba.",
+        "arrival": "Masukkan Embung Nglanggeran sebagai tujuan dan ikuti jalan masuk waduk; titik awal pendakian Gunung Api Purba berbeda.",
+        "photo": "Dari jalur resmi, ambil sudut rendah untuk menempatkan pantulan air di depan bukit batu."
+      },
+      "en": {
+        "look": "This hilltop reservoir pairs water reflections with the silhouette of the ancient volcanic cliffs.",
+        "arrival": "Set Embung Nglanggeran as the destination and follow the reservoir approach. The ancient volcano trail has a separate starting point.",
+        "photo": "From the designated path, use a low angle to place the reflected water in front of the rock hills."
+      }
+    }
+  },
+  {
+    "slug": "jogja-national-museum",
+    "name": "Jogja National Museum",
+    "group": 1,
+    "address": "Jalan Prof. Ki Amri Yahya, Wirobrajan, Kota Yogyakarta",
+    "mapName": "Jogja National Museum",
+    "image": "/attractions/jogja-national-museum.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File%3APameran_di_Jogja_National_Museum.jpg",
+    "source": "https://jogjanationalmuseum.com/",
+    "copy": {
+      "id": {
+        "look": "Ruang pamer di kompleks bekas kampus seni menjadi tuan rumah pameran temporer; kunjungan mengikuti program yang sedang berjalan.",
+        "arrival": "Tuju Jalan Prof. Ki Amri Yahya di Wirobrajan dan cari pintu acara pada pengumuman penyelenggara.",
+        "photo": "Foto lorong kompleks dari area terbuka; untuk karya seni, ikuti ketentuan masing-masing pameran."
+      },
+      "en": {
+        "look": "Exhibition spaces in a former arts campus host temporary shows. Plan the visit around the current programme.",
+        "arrival": "Head to Jalan Prof. Ki Amri Yahya in Wirobrajan and look for the event’s entrance in the organiser’s announcement.",
+        "photo": "Photograph the complex’s corridors from public areas and follow each exhibition’s rules for artworks."
+      }
+    }
+  }
+]
