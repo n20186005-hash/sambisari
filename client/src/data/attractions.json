@@ -721,13 +721,19 @@
       "en": "Balai Pelestarian Kebudayaan Region X and Universitas Islam Indonesia jointly manage the site."
     },
     "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/3937/candi-kimpulan",
-    "addressEn": "UII Integrated Campus, Jalan Kaliurang, Sleman"
+    "addressEn": "UII Integrated Campus, Jalan Kaliurang, Sleman",
+    "mapPlaceId": "ChIJb_2dM5heei4Rs3BTFhiOphg",
+    "rating": {
+      "id": "4,7/5 · 249 ulasan Google Maps, dicatat pada 29 Maret 2024 oleh Citiesreview (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 249 Google Maps reviews, recorded by Citiesreview on 29 March 2024 (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://fliphtml5.com/zujqe/soae/Citiesreview_5_-_The_Urban_Pulse:_Big_Data_Approaches_for_Advanced_Urban_Mobility_Analysis/6/"
   },
   {
     "slug": "candi-gampingan",
     "name": "Candi Gampingan",
     "group": 0,
-    "address": "Gampingan, Sitimulyo, Piyungan, Bantul",
+    "address": "Jl. Gampingan, Sitimulyo, Piyungan, Bantul",
     "mapName": "Candi Gampingan",
     "image": "/attractions/candi-gampingan.webp",
     "credit": "https://jogjacagar.jogjaprov.go.id/detail/521/candi-gampingan",
@@ -760,7 +766,8 @@
       "id": "Rencana kerja Kabupaten Bantul mencatat situs ini sebagai aset Balai Pelestarian Cagar Budaya DIY.",
       "en": "Bantul Regency’s work plan lists the site as an asset of the Yogyakarta heritage conservation office."
     },
-    "operatorSource": "https://peraturan.bpk.go.id/Download/315385/Peraturan%20Bupati%20Bantul%2034%202023.pdf#page=325"
+    "operatorSource": "https://peraturan.bpk.go.id/Download/315385/Peraturan%20Bupati%20Bantul%2034%202023.pdf#page=325",
+    "mapLocation": "5C7P+PW4, Sitimulyo, Piyungan, Bantul"
   },
   {
     "slug": "museum-dirgantara-mandala",
@@ -1215,8 +1222,8 @@
     "slug": "kotagede-royal-cemetery",
     "name": "Kotagede Royal Cemetery",
     "group": 1,
-    "address": "Jagalan, Banguntapan, Bantul",
-    "mapName": "Makam Raja Mataram Kotagede",
+    "address": "Jl. Masjid Besar Mataram, Sayangan, Jagalan, Banguntapan, Bantul",
+    "mapName": "Makam Raja-Raja Mataram Kotagede",
     "image": "/attractions/kotagede-royal-cemetery.webp",
     "credit": "https://commons.wikimedia.org/wiki/File%3AMakam_Raja_Mataram_Kotagede.jpg",
     "source": "https://jogja-indonesia.jogjakota.go.id/wonder-wander/tourist-favorite/Z_iNa108I7OqeauIT75PZGuYuXybxspFKvS4hIi5",

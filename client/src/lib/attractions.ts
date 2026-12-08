@@ -9,8 +9,9 @@ export const attractionPath = (place: Attraction) => place.slug + "/";
 export const localizedPath = (lang: Language, path: string) => (lang === "en" ? "/en/" : "/") + path;
 
 export function mapUrl(place: Attraction) {
-  return "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent(`${place.mapName}, ${place.address}, Indonesia`);
+  const query = encodeURIComponent(`${place.mapName}, ${place.mapLocation ?? place.address}, Indonesia`);
+  const placeId = place.mapPlaceId ? `&query_place_id=${encodeURIComponent(place.mapPlaceId)}` : "";
+  return `https://www.google.com/maps/search/?api=1&query=${query}${placeId}`;
 }
 
 export function attractionTitle(place: Attraction, lang: Language) {
