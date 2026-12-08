@@ -169,7 +169,7 @@ export function AttractionPage({ place, lang }: { place: Attraction; lang: Langu
       {[
         [planning.question, planning.answer],
         [id ? "Apa nama tempat untuk aplikasi kendaraan?" : "Which place name should I use in a ride app?", <a href={map}>{place.mapName} · {place.address}</a>],
-        [id ? "Bagaimana melihat ulasan tempat ini?" : "Where can I read reviews for this site?", <a href={map}>{id ? "Buka ulasan" : "Open reviews for"} {place.name} ↗</a>],
+        ...(content.faq ? [content.faq] : []),
         [id ? "Bagaimana mengecek jadwal atau tiket?" : "How do I check hours or tickets?", <a href={place.source}>{id ? "Buka informasi tempat sebelum berangkat." : "Open visitor information before leaving."}</a>],
         [id ? "Bagaimana mengecek akses tanpa tangga?" : "How can I check for step-free access?", id ? "Tanyakan kepada petugas tentang jalur dari titik turun ke area utama, termasuk permukaan jalan dan tangga." : "Ask staff about the route from the drop-off to the main visitor area, including surfaces and steps."],
       ].map(([question, answer]) => <details key={String(question)} className="attraction-question">

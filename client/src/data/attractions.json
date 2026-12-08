@@ -50,14 +50,22 @@
         "arrival": "Masuk melalui jalan kampung Bendan dari koridor Jogja–Solo; lanjutkan ke Kalasan di sisi lain jalan utama.",
         "photo": "Ambil sudut serong agar deret jendela depan dan samping terlihat bersamaan.",
         "history": "Candi Buddha ini berada dekat Kalasan dan bangunannya menyerupai wihara bertingkat. Lubang balok pada dinding menunjukkan bekas lantai kayu di bagian dalam.",
-        "walk": "Mulai di muka timur, susuri sisi panjang untuk membandingkan jendela dan relung, lalu kembali melalui halaman."
+        "walk": "Mulai di muka timur, susuri sisi panjang untuk membandingkan jendela dan relung, lalu kembali melalui halaman.",
+        "faq": [
+          "Bisakah saya melihat bekas lantai tanpa masuk?",
+          "Cari lubang penopang pada dinding dari bukaan yang terlihat di jalur pengunjung."
+        ]
       },
       "en": {
         "look": "Look for two tiers of windows and niches on this Buddhist building associated with monastic life.",
         "arrival": "Approach through Bendan village from the Jogja–Solo corridor, then continue to Kalasan on the other side of the main road.",
         "photo": "Shoot from an angle that captures the windows on both the front and side.",
         "history": "This Buddhist temple stands near Kalasan and resembles a multi-storey monastery. Beam sockets in the walls show where an internal wooden floor once sat.",
-        "walk": "Start at the east front, follow the long side to compare windows and niches, then return through the grounds."
+        "walk": "Start at the east front, follow the long side to compare windows and niches, then return through the grounds.",
+        "faq": [
+          "Can I see traces of the floor from outside?",
+          "Look for the beam sockets through openings visible from the visitor path."
+        ]
       }
     },
     "fees": {
@@ -86,14 +94,22 @@
         "arrival": "Dari Tirtomartani, arahkan kendaraan ke Dusun Kedulan dan gunakan titik turun di kawasan candi.",
         "photo": "Mulai dari tepi pelataran untuk memasukkan candi induk dan bangunan pendamping dalam satu bingkai.",
         "history": "Candi Hindu ini ditemukan kembali pada 1993 di bawah endapan vulkanik. Pemugarannya menyatukan batu-batu yang ditemukan kembali di situs.",
-        "walk": "Dari tepian area galian, bandingkan elevasi tanah sekitar dengan dasar candi, lalu lihat susunan candi utama dan pendamping."
+        "walk": "Dari tepian area galian, bandingkan elevasi tanah sekitar dengan dasar candi, lalu lihat susunan candi utama dan pendamping.",
+        "faq": [
+          "Dari mana kedalaman situs paling jelas?",
+          "Bandingkan pagar tepi galian dengan dasar pelataran dari atas sebelum turun."
+        ]
       },
       "en": {
         "look": "See the restored main temple and its companion shrines at a site uncovered beneath layers of sediment.",
         "arrival": "From Tirtomartani, head into Kedulan village and choose a drop-off at the temple grounds.",
         "photo": "Start at the edge of the court to frame the main temple and its companion shrines together.",
         "history": "This Hindu temple was rediscovered beneath volcanic deposits in 1993. Restoration reassembled stones recovered on site.",
-        "walk": "From the excavation rim, compare the surrounding ground with the temple floor, then trace the arrangement of the main and companion shrines."
+        "walk": "From the excavation rim, compare the surrounding ground with the temple floor, then trace the arrangement of the main and companion shrines.",
+        "faq": [
+          "Where is the depth of the site clearest?",
+          "Compare the excavation rim with the courtyard floor before descending."
+        ]
       }
     },
     "fees": {
@@ -126,14 +142,22 @@
         "arrival": "Dekati lewat permukiman Gebang di Wedomartani; gunakan pin candi karena banyak jalan kecil di sekitar situs.",
         "photo": "Potret dari halaman agar bentuk atap dan proporsi bangunan tetap terbaca.",
         "history": "Candi Hindu kecil ini dipugar pada 1930-an setelah temuan arca Ganesha membantu mengungkap situsnya.",
-        "walk": "Kelilingi bangunan melalui halaman dan cari Ganesha di sisi barat serta bentuk lingga di puncak."
+        "walk": "Kelilingi bangunan melalui halaman dan cari Ganesha di sisi barat serta bentuk lingga di puncak.",
+        "faq": [
+          "Di sisi mana saya mencari Ganesha?",
+          "Cari relung di sisi barat dari luar bangunan."
+        ]
       },
       "en": {
         "look": "This compact temple has a Ganesha figure in the rear niche and no prominent front staircase.",
         "arrival": "Approach through the Gebang neighbourhood in Wedomartani and use the temple pin to navigate the small streets.",
         "photo": "Frame the building from the grounds to show its roof form and overall proportions.",
         "history": "This small Hindu temple was restored in the 1930s after the discovery of a Ganesha statue drew attention to the site.",
-        "walk": "Walk around the temple grounds and look for Ganesha on the west side and the lingga-shaped crown."
+        "walk": "Walk around the temple grounds and look for Ganesha on the west side and the lingga-shaped crown.",
+        "faq": [
+          "Which side should I check for Ganesha?",
+          "Look for the west-facing niche from outside the shrine."
+        ]
       }
     },
     "fees": {
@@ -166,14 +190,22 @@
         "arrival": "Gunakan pintu pengunjung Taman Wisata Candi Prambanan dari Jalan Jogja–Solo; sisihkan waktu untuk berjalan dari gerbang.",
         "photo": "Ambil foto dari pelataran luar untuk melihat susunan menara, lalu cari detail ukiran dari jalur yang dibuka.",
         "history": "Kompleks Hindu abad ke-9 ini menempatkan kuil Siwa di tengah, dengan kuil Brahma dan Wisnu di sisinya. Relief Ramayana dapat dibaca sebagai adegan berurutan.",
-        "walk": "Lihat susunan menara dari pelataran dahulu. Jika galeri terbuka, ikuti pagar langkan dan amati beberapa panel berurutan sebelum beralih ke candi lain."
+        "walk": "Lihat susunan menara dari pelataran dahulu. Jika galeri terbuka, ikuti pagar langkan dan amati beberapa panel berurutan sebelum beralih ke candi lain.",
+        "faq": [
+          "Apa yang dilihat jika waktu terbatas?",
+          "Mulai dari pelataran utama, pilih satu galeri relief yang terbuka, lalu sisakan waktu untuk jalan kembali ke pintu keluar."
+        ]
       },
       "en": {
         "look": "In the central court, the Shiva, Brahma and Vishnu towers rise above their companion shrines. Look for Ramayana panels when temple access is open.",
         "arrival": "Use the Prambanan Temple Park visitor entrance off the Jogja–Solo road and allow time to walk from the gate.",
         "photo": "Photograph from the outer court to show the towers together, then look for carving details from open paths.",
         "history": "This ninth-century Hindu complex places the Shiva temple in the middle, with Brahma and Vishnu shrines to either side. Its Ramayana reliefs unfold as a sequence of scenes.",
-        "walk": "Read the arrangement of towers from the courtyard. When the gallery is open, follow the balustrade and examine a few consecutive panels before moving to another shrine."
+        "walk": "Read the arrangement of towers from the courtyard. When the gallery is open, follow the balustrade and examine a few consecutive panels before moving to another shrine.",
+        "faq": [
+          "What should I prioritise on a short visit?",
+          "Start in the main courtyard, choose one open relief gallery and allow time to walk back to the exit."
+        ]
       }
     },
     "operator": {
@@ -200,14 +232,22 @@
         "arrival": "Pilih pintu Ratu Boko untuk kendaraan; perjalanan ke sini terpisah dari pintu masuk Prambanan.",
         "photo": "Bingkai lapisan gerbang dari jalur pendekatan dan sisakan ruang di atasnya saat cahaya sore bagus.",
         "history": "Gerbang bertingkat, fondasi pendopo dan kolam batu memperlihatkan bahwa kompleks di punggung bukit ini mencakup beberapa jenis ruang.",
-        "walk": "Lewati gerbang luar, berhenti di pelataran untuk membandingkan kedua ambang, lalu ikuti jalur ke bekas pendopo."
+        "walk": "Lewati gerbang luar, berhenti di pelataran untuk membandingkan kedua ambang, lalu ikuti jalur ke bekas pendopo.",
+        "faq": [
+          "Apakah rute gerbang cocok untuk kunjungan singkat?",
+          "Ya. Fokus pada dua gerbang dan pelataran di antaranya, lalu kembali sebelum melanjutkan ke area kolam."
+        ]
       },
       "en": {
         "look": "Stepped gateways, terraces and pool remains reveal the layout of the hilltop complex.",
         "arrival": "Set Ratu Boko as the vehicle destination. Its entrance is separate from Prambanan’s.",
         "photo": "Frame the successive gateways from the approach path and leave room above them in good afternoon light.",
         "history": "Stepped gates, pavilion foundations and stone pools show how this hilltop complex accommodated different kinds of space.",
-        "walk": "Pass through the outer gate, pause in the courtyard to compare the two thresholds, then follow the path to the former pavilion."
+        "walk": "Pass through the outer gate, pause in the courtyard to compare the two thresholds, then follow the path to the former pavilion.",
+        "faq": [
+          "Can I see the gates on a short visit?",
+          "Yes. Focus on the two gates and the courtyard between them, then turn back before the pool area."
+        ]
       }
     },
     "operator": {
@@ -234,14 +274,22 @@
         "arrival": "Atur kendaraan menuju Groyokan. Gabungkan dengan Tebing Breksi sebagai pemberhentian terpisah di Sambirejo.",
         "photo": "Dari tepi pelataran atas, pakai sudut lebar untuk menunjukkan candi dan lanskap bukit.",
         "history": "Kompleks Hindu di perbukitan Sambirejo dibangun pada teras bertingkat. Tiga candi perwara berhadapan dengan candi induk di teras atas.",
-        "walk": "Naik dari teras masuk, berhenti sebelum tangga terakhir untuk melihat tata letak, lalu dekati candi utama lewat jalur terbuka."
+        "walk": "Naik dari teras masuk, berhenti sebelum tangga terakhir untuk melihat tata letak, lalu dekati candi utama lewat jalur terbuka.",
+        "faq": [
+          "Bagaimana melihat teras atas tanpa terburu-buru?",
+          "Sisakan jeda setelah tangga dan lihat susunan candi dari pelataran sebelum mendekati bangunan."
+        ]
       },
       "en": {
         "look": "Hillside terraces lead to the main temple and three companion shrines at the top.",
         "arrival": "Arrange transport to Groyokan. Pair it with a separate stop at Tebing Breksi in Sambirejo.",
         "photo": "From the upper court, use a wide angle to show the temple in its hillside setting.",
         "history": "This Hindu complex in the Sambirejo hills occupies stepped terraces. Three companion shrines face the main temple on the upper terrace.",
-        "walk": "Climb from the entry terrace, pause before the final steps to read the layout, then approach the main shrine along the open path."
+        "walk": "Climb from the entry terrace, pause before the final steps to read the layout, then approach the main shrine along the open path.",
+        "faq": [
+          "How can I take my time on the upper terraces?",
+          "Pause after the stairs and take in the layout from the court before approaching the shrines."
+        ]
       }
     },
     "fees": {
@@ -280,14 +328,22 @@
         "arrival": "Arahkan kendaraan ke Dusun Candisari dan pilih pin Candi Barong untuk mendekati teras dari jalur masuknya.",
         "photo": "Bingkai dua candi bersama dari teras yang lebih rendah untuk memperlihatkan susunan bertingkat.",
         "history": "Nama Barong merujuk pada ornamen kala di relung candi. Situs Hindu ini menempatkan dua bangunan utama di teras tertinggi.",
-        "walk": "Ikuti garis tengah teras dan bandingkan kedua candi dari halaman atas. Dekati satu relung untuk melihat ornamen dari samping."
+        "walk": "Ikuti garis tengah teras dan bandingkan kedua candi dari halaman atas. Dekati satu relung untuk melihat ornamen dari samping.",
+        "faq": [
+          "Perlukah memasuki candi untuk melihat ornamen?",
+          "Ornamen utama terlihat dari luar, terutama di sekeliling relung."
+        ]
       },
       "en": {
         "look": "Two main shrines stand on the highest terrace. The kala and makara ornaments reward a closer look at the niches.",
         "arrival": "Head into Candisari and select the Candi Barong pin to approach via its entrance path.",
         "photo": "Frame the two shrines together from a lower terrace to show the stepped layout.",
         "history": "Barong refers to the kala ornaments above the temple niches. The Hindu site sets two principal shrines on its highest terrace.",
-        "walk": "Follow the terraces up the central axis and compare the two shrines from the upper court. Approach one niche to see its carving in profile."
+        "walk": "Follow the terraces up the central axis and compare the two shrines from the upper court. Approach one niche to see its carving in profile.",
+        "faq": [
+          "Do I need to enter the shrines to see the carvings?",
+          "The main carvings are visible from outside, especially around the niches."
+        ]
       }
     },
     "fees": {
@@ -316,14 +372,22 @@
         "arrival": "Tuju Dusun Cepit melalui jalan desa. Jika melanjutkan ke Ratu Boko, gunakan kendaraan menuju pintu bukit.",
         "photo": "Gunakan halaman depan untuk memperlihatkan bangunan dan latar perbukitan.",
         "history": "Candi Buddha ini berdiri di dataran kaki Bukit Ijo. Struktur pendamping yang rendah membantu menunjukkan luas asli kompleks.",
-        "walk": "Amati candi utama dari halaman depan, kemudian ikuti batas tapak untuk melihat jejak bangunan di sekitarnya."
+        "walk": "Amati candi utama dari halaman depan, kemudian ikuti batas tapak untuk melihat jejak bangunan di sekitarnya.",
+        "faq": [
+          "Bagaimana mengenali bekas bangunan pendamping?",
+          "Cari susunan batu rendah di sekitar bangunan utama dari batas jalur pengunjung."
+        ]
       },
       "en": {
         "look": "This Buddhist temple stands on low ground at the foot of the hills. Look at the entrance stairs and exterior niches.",
         "arrival": "Take the village road to Cepit. For Ratu Boko afterward, take a vehicle to the hilltop entrance.",
         "photo": "Use the front grounds to frame the building against the hills.",
         "history": "This Buddhist shrine stands on the plain at the foot of Ijo hill. Low companion structures help show the original extent of the complex.",
-        "walk": "Take in the main temple from the front court, then follow the edge of the site to see the surrounding structural traces."
+        "walk": "Take in the main temple from the front court, then follow the edge of the site to see the surrounding structural traces.",
+        "faq": [
+          "How can I spot the companion structures?",
+          "Look for low stone outlines around the main shrine from the visitor path."
+        ]
       }
     },
     "fees": {
@@ -352,14 +416,22 @@
         "arrival": "Tuju Blambangan di Jogotirto dan sisakan waktu untuk berjalan menanjak menuju gundukan.",
         "photo": "Potret dari jalur dengan cahaya menyamping agar bentuk gundukan tampak jelas.",
         "history": "Nama Abang merujuk pada bata merah yang tersisa. Bentuk gundukan memperlihatkan siluet tapak, sementara bagian bata terbuka memberi petunjuk tentang bahan bangunannya.",
-        "walk": "Naik melalui jalur tanah dan berhenti di bahu bukit. Amati perubahan dari rumput ke bata tanpa menginjak sisa struktur."
+        "walk": "Naik melalui jalur tanah dan berhenti di bahu bukit. Amati perubahan dari rumput ke bata tanpa menginjak sisa struktur.",
+        "faq": [
+          "Apa yang berubah pada jalur setelah hujan?",
+          "Jalur tanah bisa licin; lihat bata dari bagian jalur yang stabil dan hindari lereng berlumpur."
+        ]
       },
       "en": {
         "look": "The summit mound contains red brick remains. See the top and its slopes from the path to understand the shape of the site.",
         "arrival": "Head to Blambangan in Jogotirto and allow time for the uphill walk to the mound.",
         "photo": "Shoot from the path in side light to show the mound’s shape.",
         "history": "Abang refers to the surviving red brick. The mound preserves the site's outline, while exposed brick gives a clue to its construction.",
-        "walk": "Use the dirt track and pause on the hillside shoulder. Look for the transition from grass to brick without stepping on the remains."
+        "walk": "Use the dirt track and pause on the hillside shoulder. Look for the transition from grass to brick without stepping on the remains.",
+        "faq": [
+          "How does rain affect the approach?",
+          "The dirt track can get slippery. View the brickwork from firm ground and avoid muddy slopes."
+        ]
       }
     },
     "operator": {
@@ -388,14 +460,22 @@
         "arrival": "Pilih pin Lava Bantal di Watuadeg; dari area masuk, dekati singkapan melalui jalur pengunjung.",
         "photo": "Gunakan zoom dari titik stabil untuk menangkap pola membulat tanpa turun ke aliran sungai.",
         "history": "Lava yang keluar di bawah laut mendingin cepat dan membentuk lobus bulat. Sungai Opak kini menyingkap penampangnya di Berbah.",
-        "walk": "Mulai dari tepian atas. Cari lobus bulat yang berdempetan pada singkapan sebelum berpindah ke sudut pandang berikutnya."
+        "walk": "Mulai dari tepian atas. Cari lobus bulat yang berdempetan pada singkapan sebelum berpindah ke sudut pandang berikutnya.",
+        "faq": [
+          "Perlukah turun ke air untuk melihat lava?",
+          "Bentuk lava terlihat dari tepian atas. Gunakan zoom untuk melihat lobus di dekat aliran."
+        ]
       },
       "en": {
         "look": "Rounded lava forms beside the Opak River record lava cooling in contact with water.",
         "arrival": "Use the Lava Bantal pin in Watuadeg and approach the outcrop from the entrance along the visitor path.",
         "photo": "Zoom from stable ground to capture rounded shapes without going down into the river.",
         "history": "Lava erupting under the sea cooled rapidly into rounded lobes. The Opak River now exposes a cross-section of those forms at Berbah.",
-        "walk": "Start on the upper bank. Look for rounded lobes packed together in the outcrop before moving to the next viewpoint."
+        "walk": "Start on the upper bank. Look for rounded lobes packed together in the outcrop before moving to the next viewpoint.",
+        "faq": [
+          "Do I need to enter the water to see the lava?",
+          "The lava shapes are visible from the upper bank. Use zoom for the lobes beside the current."
+        ]
       }
     },
     "hours": {
@@ -434,14 +514,22 @@
         "arrival": "Arahkan kendaraan ke pintu Taman Tebing Breksi di Sambirejo; lanjutkan ke Candi Ijo dengan kendaraan bila keduanya masuk rute.",
         "photo": "Potret relief dari bawah; gunakan sudut lebar dari pelataran atas ketika akses dibuka.",
         "history": "Bekas penambangan di Sambirejo meninggalkan dinding berlapis yang kini menjadi objek wisata. Relief di muka tebing dipahat setelah masa penambangan.",
-        "walk": "Baca lapisan batu dari pelataran bawah, lihat relief dari jarak cukup, lalu gunakan tangga terbuka menuju pandangan atas."
+        "walk": "Baca lapisan batu dari pelataran bawah, lihat relief dari jarak cukup, lalu gunakan tangga terbuka menuju pandangan atas.",
+        "faq": [
+          "Apa yang dapat dilihat tanpa naik tangga?",
+          "Pelataran bawah memberi pandangan ke lapisan batu dan beberapa relief besar."
+        ]
       },
       "en": {
         "look": "This former quarry exposes rock layers and carved reliefs on the cliff face. Steps lead to wider views.",
         "arrival": "Head to the Taman Tebing Breksi entrance in Sambirejo and continue to Candi Ijo by vehicle if visiting both.",
         "photo": "Photograph the reliefs from below, then use a wide angle from the upper terrace when open.",
         "history": "Former quarrying in Sambirejo left a layered rock face now visited as a landmark. Its decorative carvings were added after the quarrying era.",
-        "walk": "Read the rock layers from the lower court, step back for the carvings, then use the open stairs for the upper view."
+        "walk": "Read the rock layers from the lower court, step back for the carvings, then use the open stairs for the upper view.",
+        "faq": [
+          "What can I see without climbing the stairs?",
+          "The lower court has views of the rock layers and several large carvings."
+        ]
       }
     },
     "fees": {
@@ -480,14 +568,22 @@
         "arrival": "Masukkan Plaosan Lor atau Candi Plaosan di Bugisan sebagai tujuan dari Prambanan; situs berada di sisi Klaten.",
         "photo": "Ambil gambar dua candi induk dari pelataran agar jarak dan simetrinya terlihat.",
         "history": "Plaosan Lor memiliki dua candi utama dalam susunan Buddha yang luas. Perhatikan perbedaan antara menara bangunan utama dan stupa kecil di sekitarnya.",
-        "walk": "Ambil pandangan frontal kedua candi sebelum berjalan sejajar pagar untuk melihat lapisan bangunan pendamping."
+        "walk": "Ambil pandangan frontal kedua candi sebelum berjalan sejajar pagar untuk melihat lapisan bangunan pendamping.",
+        "faq": [
+          "Pin mana untuk melihat dua candi utama?",
+          "Pilih Plaosan Lor di Bugisan, Klaten, saat mengatur titik turun."
+        ]
       },
       "en": {
         "look": "At Plaosan Lor, twin main temples stand among rows of smaller structures. Notice the symmetry and the transition from the outer grounds to the main buildings.",
         "arrival": "From Prambanan, set Plaosan Lor or Candi Plaosan in Bugisan as your destination. The site is on the Klaten side.",
         "photo": "Frame both main temples from the court to show their spacing and symmetry.",
         "history": "Plaosan Lor has two main temples in a broad Buddhist complex. Notice the contrast between the main towers and the smaller surrounding stupas.",
-        "walk": "Take in both temples from the front, then follow the boundary to see how rows of smaller structures are layered around them."
+        "walk": "Take in both temples from the front, then follow the boundary to see how rows of smaller structures are layered around them.",
+        "faq": [
+          "Which pin leads to the two main temples?",
+          "Choose Plaosan Lor in Bugisan, Klaten, for your drop-off."
+        ]
       }
     },
     "operator": {
@@ -511,14 +607,22 @@
         "arrival": "Tuju Kebon Dalem Kidul di Klaten; gunakan pin Candi Sojiwan untuk mencapai halaman situs dari jalan desa.",
         "photo": "Coba foto frontal seluruh candi, lalu detail relief dari batas jalan pengunjung.",
         "history": "Candi Buddha di Klaten ini dikenal dengan panel cerita binatang pada kaki bangunan. Relief rendah paling mudah dibaca dari jarak dekat yang diizinkan.",
-        "walk": "Mulai dengan melihat bentuk candi secara utuh. Setelah itu, susuri bagian dasar dan ikuti beberapa panel secara berurutan."
+        "walk": "Mulai dengan melihat bentuk candi secara utuh. Setelah itu, susuri bagian dasar dan ikuti beberapa panel secara berurutan.",
+        "faq": [
+          "Bagaimana melihat cerita pada relief?",
+          "Cari panel berdekatan pada dasar candi dan amati perubahan tokoh binatang dari satu panel ke berikutnya."
+        ]
       },
       "en": {
         "look": "The animal-story panels at the base of this Buddhist temple are easy to miss. Look low before turning your attention to the roof.",
         "arrival": "Head to Kebon Dalem Kidul in Klaten and use the Candi Sojiwan pin to reach the grounds via the village road.",
         "photo": "Try a full frontal view, then photograph relief details from the visitor path.",
         "history": "This Buddhist temple in Klaten is known for animal fables carved into its base. The low reliefs are easiest to read from the closest permitted point.",
-        "walk": "Look at the whole shrine first. Then follow the base and read a few panels in sequence."
+        "walk": "Look at the whole shrine first. Then follow the base and read a few panels in sequence.",
+        "faq": [
+          "How can I follow the relief stories?",
+          "Find neighbouring panels at the base and watch how the animal characters change from one scene to the next."
+        ]
       }
     },
     "operator": {
@@ -542,14 +646,22 @@
         "arrival": "Tuju Kampus Terpadu Universitas Islam Indonesia di Jalan Kaliurang dan ikuti petunjuk perpustakaan serta prosedur tamu.",
         "photo": "Dari batas area yang diizinkan, bingkai struktur candi bersama lantai dan dinding bangunan kampus.",
         "history": "Pekerjaan pembangunan perpustakaan UII pada 2009 menyingkap fondasi candi. Ruang kampus sekarang mengelilingi situs yang dipertahankan di tempat penemuannya.",
-        "walk": "Masuk melalui akses kampus, gunakan area pandang perpustakaan dan bandingkan susunan pagar batu dengan fondasi di tengah."
+        "walk": "Masuk melalui akses kampus, gunakan area pandang perpustakaan dan bandingkan susunan pagar batu dengan fondasi di tengah.",
+        "faq": [
+          "Di mana saya harus menuju setelah tiba di kampus?",
+          "Arahkan kendaraan ke perpustakaan pusat UII dan tanyakan akses pengunjung ke area pandang candi."
+        ]
       },
       "en": {
         "look": "This site at the UII library shows the stone layout of a Hindu temple uncovered during campus construction.",
         "arrival": "Head to the Universitas Islam Indonesia campus on Jalan Kaliurang and follow library signs and visitor procedures.",
         "photo": "From the permitted visitor area, frame the temple remains with the surrounding campus architecture.",
         "history": "Construction of the UII library in 2009 exposed the temple foundations. The campus building now surrounds the remains in the place they were found.",
-        "walk": "Enter through the campus and use the library viewing area to compare the stone enclosure with the foundations in the centre."
+        "walk": "Enter through the campus and use the library viewing area to compare the stone enclosure with the foundations in the centre.",
+        "faq": [
+          "Where should I go once I reach campus?",
+          "Head to the UII central library and ask about visitor access to the temple viewing area."
+        ]
       }
     },
     "operator": {
@@ -573,14 +685,22 @@
         "arrival": "Tuju Dusun Gampingan di Sitimulyo, Piyungan; pilih pin situs agar tidak menuju kawasan Gamping di Sleman.",
         "photo": "Ambil detail pahatan dengan cahaya menyamping untuk memperjelas garis pada batu.",
         "history": "Sisa bangunan di Sitimulyo mempertahankan panel pahatan hewan pada kaki candi. Bagian rendah ini menjadi fokus utama pengamatan.",
-        "walk": "Kenali bentuk dasar dari halaman, lalu amati panel dari samping agar bayangannya menampakkan relief."
+        "walk": "Kenali bentuk dasar dari halaman, lalu amati panel dari samping agar bayangannya menampakkan relief.",
+        "faq": [
+          "Kapan pahatan rendah lebih mudah dilihat?",
+          "Cahaya dari samping memperjelas relief; ubah posisi di jalur sebelum mendekat."
+        ]
       },
       "en": {
         "look": "The surviving base carries animal reliefs, including birds. Allow time to examine those low panels from the path.",
         "arrival": "Head to Gampingan hamlet in Sitimulyo, Piyungan, and use the site pin to avoid being routed to Gamping in Sleman.",
         "photo": "Use side light to bring out the lines of the carvings.",
         "history": "The remains at Sitimulyo preserve animal carvings on the temple base. These low panels are the main feature to study.",
-        "walk": "Read the outline from the grounds, then look across the panels at an angle so shadows reveal the relief."
+        "walk": "Read the outline from the grounds, then look across the panels at an angle so shadows reveal the relief.",
+        "faq": [
+          "When are the low carvings easier to see?",
+          "Side lighting makes the relief clearer. Change your angle on the path before moving closer."
+        ]
       }
     },
     "operator": {
@@ -604,14 +724,22 @@
         "arrival": "Masukkan nama museum sebagai tujuan; ikuti petunjuk akses tamu di kompleks pangkalan dan siapkan identitas.",
         "photo": "Jika diizinkan, ambil gambar dari sudut depan pesawat agar sayap dan badan terbaca bersama.",
         "history": "Museum TNI Angkatan Udara ini mengumpulkan pesawat dan artefak penerbangan. Bentuk sayap, mesin dan kokpit membantu membaca perbedaan fungsi antar pesawat.",
-        "walk": "Awali dengan ruang pengantar, lalu pilih beberapa pesawat dan cocokkan penjelasan panel dengan detail yang tampak."
+        "walk": "Awali dengan ruang pengantar, lalu pilih beberapa pesawat dan cocokkan penjelasan panel dengan detail yang tampak.",
+        "faq": [
+          "Apa yang cocok untuk anak yang suka pesawat?",
+          "Pilih dua pesawat dengan bentuk berbeda dan ajak anak membandingkan sayap dan mesinnya."
+        ]
       },
       "en": {
         "look": "Rows of aircraft and Indonesian Air Force collections trace the history of military aviation in Indonesia.",
         "arrival": "Set the museum as your destination, follow visitor directions at the air base and carry identification.",
         "photo": "Where photography is permitted, frame the aircraft from a front angle to show both wings and fuselage.",
         "history": "This Indonesian Air Force museum brings together aircraft and aviation artefacts. Wing, engine and cockpit shapes reveal differences in what each aircraft was built to do.",
-        "walk": "Begin in the introductory gallery, then choose a few aircraft and match the labels to features you can see."
+        "walk": "Begin in the introductory gallery, then choose a few aircraft and match the labels to features you can see.",
+        "faq": [
+          "What works well for children interested in aircraft?",
+          "Pick two differently shaped aircraft and compare their wings and engines together."
+        ]
       }
     },
     "operator": {
@@ -634,14 +762,22 @@
         "arrival": "Gunakan alamat di Jalan Laksda Adisucipto; rencanakan museum sebagai pemberhentian antara pusat kota dan Kalasan.",
         "photo": "Mulai dari arsitektur luar, lalu ikuti ketentuan galeri sebelum memotret koleksi.",
         "history": "Kompleks tepi Sungai Gajah Wong menggabungkan rumah, ruang kerja dan galeri Affandi. Atap melengkung merupakan bagian dari karakter arsitekturnya.",
-        "walk": "Perhatikan atap dari halaman, lalu pilih beberapa potret di galeri dan amati sapuan catnya dari dekat sesuai batas ruang."
+        "walk": "Perhatikan atap dari halaman, lalu pilih beberapa potret di galeri dan amati sapuan catnya dari dekat sesuai batas ruang.",
+        "faq": [
+          "Bagian mana yang menarik bagi penggemar arsitektur?",
+          "Lihat siluet atap galeri dari halaman dan perhatikan hubungan bangunan dengan tepian sungai."
+        ]
       },
       "en": {
         "look": "Look for Affandi’s expressive brushwork and the distinctive gallery roof that is part of the museum experience.",
         "arrival": "Use the Jalan Laksda Adisucipto address and make the museum a stop between the city centre and Kalasan.",
         "photo": "Start with the exterior architecture and check gallery rules before photographing collections.",
         "history": "The complex by the Gajah Wong River combines Affandi’s home, work space and galleries. Curved roofs are a distinctive part of its architecture.",
-        "walk": "Look at the roofs from the courtyard, then choose several portraits in the galleries and study their brushwork from the permitted viewing distance."
+        "walk": "Look at the roofs from the courtyard, then choose several portraits in the galleries and study their brushwork from the permitted viewing distance.",
+        "faq": [
+          "What should architecture fans look for?",
+          "Look at the gallery roofline from the courtyard and notice how the buildings sit beside the river."
+        ]
       }
     },
     "operator": {
@@ -664,14 +800,22 @@
         "arrival": "Naik kendaraan melalui Jalan Kaliurang dan pilih pintu museum. Cek pilihan tur dan slot sebelum berangkat.",
         "photo": "Gunakan area luar yang ditunjuk untuk foto dan ikuti aturan pemandu di ruang koleksi.",
         "history": "Koleksi di Kaliurang menelusuri kehidupan keluarga kerajaan Jawa melalui potret, batik dan kisah pribadi. Ruang-ruangnya mengikuti kontur lereng.",
-        "walk": "Mulai di loket tur dan ikuti urutan pemandu. Gunakan jeda antar ruang untuk menghubungkan motif kain dengan tokoh yang baru diperkenalkan."
+        "walk": "Mulai di loket tur dan ikuti urutan pemandu. Gunakan jeda antar ruang untuk menghubungkan motif kain dengan tokoh yang baru diperkenalkan.",
+        "faq": [
+          "Kapan sebaiknya mengecek jadwal tur?",
+          "Sebelum berangkat ke Kaliurang, pilih jenis tur dan jamnya agar waktu perjalanan sesuai dengan jadwal kunjungan."
+        ]
       },
       "en": {
         "look": "Tours introduce Javanese court culture through clothing, photographs and royal family stories in buildings set into Kaliurang’s terrain.",
         "arrival": "Travel up Jalan Kaliurang to the museum entrance. Check tour options and slots before setting out.",
         "photo": "Use designated outdoor photo areas and follow the guide’s rules inside the collections.",
         "history": "The Kaliurang collection traces the lives of Javanese royal families through portraits, batik and personal stories. Gallery rooms follow the hillside contours.",
-        "walk": "Start at the tour desk and follow the guide’s sequence. Between rooms, connect the textile patterns with the people just introduced."
+        "walk": "Start at the tour desk and follow the guide’s sequence. Between rooms, connect the textile patterns with the people just introduced.",
+        "faq": [
+          "When should I check tour availability?",
+          "Before leaving for Kaliurang, choose a tour and time so your journey matches the visit schedule."
+        ]
       }
     },
     "operator": {
@@ -694,14 +838,22 @@
         "arrival": "Gunakan pin Museum Gunungapi Merapi di Pakem saat naik dari kota; jadwalkan terpisah dari titik keberangkatan jip.",
         "photo": "Bingkai bentuk luar museum dari halaman; ikuti rambu sebelum memotret ruang pamer.",
         "history": "Museum ini menempatkan erupsi Merapi dalam konteks sejarah dan geologi melalui model, foto dan material vulkanik.",
-        "walk": "Mulai dengan model gunung untuk mengenali arah lereng, kemudian cocokkan dengan foto erupsi dan peta pada panel."
+        "walk": "Mulai dengan model gunung untuk mengenali arah lereng, kemudian cocokkan dengan foto erupsi dan peta pada panel.",
+        "faq": [
+          "Apa yang baik dilihat sebelum menuju lereng Merapi?",
+          "Gunakan model gunung dan peta erupsi untuk memperkirakan arah lereng yang akan dilalui."
+        ]
       },
       "en": {
         "look": "Volcano models and geology exhibits put Merapi in context before you explore its foothills.",
         "arrival": "Use the Museum Gunungapi Merapi pin in Pakem when coming from the city and plan it separately from jeep departure points.",
         "photo": "Frame the museum’s exterior from the grounds and check signage before photographing displays.",
         "history": "Models, photographs and volcanic material put Merapi’s eruptions into geological and historical context.",
-        "walk": "Start with the volcano model to orient yourself on the slopes, then match those directions to eruption photographs and maps."
+        "walk": "Start with the volcano model to orient yourself on the slopes, then match those directions to eruption photographs and maps.",
+        "faq": [
+          "What should I see before heading onto Merapi's slopes?",
+          "Use the volcano model and eruption maps to orient yourself to the slopes you plan to visit."
+        ]
       }
     },
     "operator": {
@@ -732,14 +884,22 @@
         "arrival": "Tuju pintu Taman Sari di Patehan. Dari kawasan Kraton, lanjutkan melalui jalan kampung ke pintu tiket.",
         "photo": "Gunakan sumbu kolam untuk komposisi simetris dan tunggu jalur kosong agar tidak menghalangi pengunjung.",
         "history": "Taman Sari dibangun untuk lingkungan Keraton pada masa Sultan Hamengku Buwono I. Kolam, gerbang dan menara memperlihatkan pembagian ruang di bekas taman air kerajaan.",
-        "walk": "Lewati gerbang menuju kompleks kolam dan lihat pembagian pelataran. Ikuti jalan kampung yang terbuka saat keluar."
+        "walk": "Lewati gerbang menuju kompleks kolam dan lihat pembagian pelataran. Ikuti jalan kampung yang terbuka saat keluar.",
+        "faq": [
+          "Bisakah berkunjung singkat di sekitar kolam saja?",
+          "Mulai dari kolam utama dan amati gerbang serta menara sebelum kembali lewat jalur yang dibuka."
+        ]
       },
       "en": {
         "look": "The Umbul Binangun court brings together the pools, walls and tower of the former royal water garden.",
         "arrival": "Head to the Taman Sari entrance in Patehan. From the Kraton area, follow neighbourhood streets to the ticket entrance.",
         "photo": "Use the pool axis for a symmetrical composition and wait for the path to clear so others can pass.",
         "history": "Taman Sari was built for the court in the reign of Sultan Hamengku Buwono I. Pools, gates and a tower show how the former royal water garden was arranged.",
-        "walk": "Pass through the gate to the bathing complex and read how the courts are divided. Leave by the open neighbourhood lanes."
+        "walk": "Pass through the gate to the bathing complex and read how the courts are divided. Leave by the open neighbourhood lanes.",
+        "faq": [
+          "Can I make a short visit focused on the pools?",
+          "Start with the main pools and look at the gateway and tower before returning along the open route."
+        ]
       }
     },
     "operator": {
@@ -763,14 +923,22 @@
         "arrival": "Tentukan bagian keraton yang ingin dikunjungi sebelum memilih pintu. Bangsal Pagelaran berada di sisi Alun-Alun Utara.",
         "photo": "Bingkai bentang tiang dan atap dari area yang diizinkan; periksa aturan foto pada ruang pamer.",
         "history": "Keraton berkembang sejak masa Sultan Hamengku Buwono I. Bangsal terbuka, halaman dan gerbang membedakan ruang penerimaan dari bagian dalam kompleks.",
-        "walk": "Gunakan pintu untuk bagian Keraton yang tertera pada tiket, lalu ikuti urutan pelataran dan bangsal yang terbuka."
+        "walk": "Gunakan pintu untuk bagian Keraton yang tertera pada tiket, lalu ikuti urutan pelataran dan bangsal yang terbuka.",
+        "faq": [
+          "Bagaimana memilih pintu kedatangan?",
+          "Cocokkan pintu dengan bagian Keraton yang tertera pada jadwal atau tiket Anda."
+        ]
       },
       "en": {
         "look": "Pavilions, courtyards and palace collections show how ceremonial space and the Sultan’s formal life are organised.",
         "arrival": "Choose the part of the palace you want to visit before selecting an entrance. Bangsal Pagelaran faces the northern square.",
         "photo": "Frame pavilion roofs and columns from approved areas and check photography rules in exhibition rooms.",
         "history": "The palace developed from the time of Sultan Hamengku Buwono I. Open pavilions, courtyards and gateways separate reception spaces from inner parts of the compound.",
-        "walk": "Use the entrance named for your ticketed part of the palace, then follow the open sequence of courts and halls."
+        "walk": "Use the entrance named for your ticketed part of the palace, then follow the open sequence of courts and halls.",
+        "faq": [
+          "How do I choose an entrance?",
+          "Match the entrance to the part of the palace listed on your schedule or ticket."
+        ]
       }
     },
     "operator": {
@@ -794,14 +962,22 @@
         "arrival": "Datang dari ujung selatan Malioboro; museum berada di koridor pejalan kaki di dekat Pasar Beringharjo.",
         "photo": "Ambil foto lurus melalui gerbang atau tunjukkan susunan bangunan dari halaman.",
         "history": "Benteng kolonial di ujung Malioboro ini kini menjadi museum sejarah. Dinding pertahanan dan sudut bastion memberi konteks pada galeri di dalamnya.",
-        "walk": "Masuk dari gerbang utama, baca bentuk halaman, lalu ikuti urutan ruang diorama sebelum kembali ke pelataran."
+        "walk": "Masuk dari gerbang utama, baca bentuk halaman, lalu ikuti urutan ruang diorama sebelum kembali ke pelataran.",
+        "faq": [
+          "Di mana mulai membaca sejarah benteng?",
+          "Lihat dinding dan bastion dari halaman sebelum masuk ke galeri diorama."
+        ]
       },
       "en": {
         "look": "The colonial fort now houses dioramas of Indonesian history. Use the courtyard as a break between galleries.",
         "arrival": "Approach from the south end of Malioboro, near Beringharjo Market on the pedestrian corridor.",
         "photo": "Shoot straight through the gateway or show the arrangement of buildings from the courtyard.",
         "history": "This colonial fort at the end of Malioboro is now a history museum. Defensive walls and projecting bastions put its interior galleries in context.",
-        "walk": "Enter through the main gate, read the shape of the courtyard, then follow the diorama galleries before returning outside."
+        "walk": "Enter through the main gate, read the shape of the courtyard, then follow the diorama galleries before returning outside.",
+        "faq": [
+          "Where should I begin with the fort's history?",
+          "Look at the walls and bastions from the courtyard before entering the diorama galleries."
+        ]
       }
     },
     "operator": {
@@ -824,14 +1000,22 @@
         "arrival": "Masuk dari koridor Malioboro–Margo Mulyo. Sepakati lokasi jemput di tepi jalan yang bisa dicapai kendaraan.",
         "photo": "Foto fasad dari ruang pejalan kaki dan minta izin sebelum memotret pedagang atau dagangan dari dekat.",
         "history": "Pasar ini tumbuh di koridor Malioboro dan menjadi pusat perdagangan kain, makanan dan kebutuhan harian. Susunan lorong membentuk kawasan dagang yang berbeda.",
-        "walk": "Tentukan pintu kembali sebelum masuk. Lihat kelompok kios batik terlebih dahulu, lalu lanjut ke makanan atau rempah sesuai kebutuhan."
+        "walk": "Tentukan pintu kembali sebelum masuk. Lihat kelompok kios batik terlebih dahulu, lalu lanjut ke makanan atau rempah sesuai kebutuhan.",
+        "faq": [
+          "Di mana menentukan titik bertemu rombongan?",
+          "Tentukan satu pintu atau penanda di sisi Malioboro sebelum masuk ke lorong kios."
+        ]
       },
       "en": {
         "look": "Start with the batik aisles near the front to compare fabrics, then explore food ingredients and spices farther inside.",
         "arrival": "Enter from the Malioboro–Margo Mulyo corridor and pick a vehicle-accessible meeting point for pickup.",
         "photo": "Photograph the facade from the pavement and ask before taking close-ups of vendors or their wares.",
         "history": "The market grew along the Malioboro corridor into a centre for textiles, food and daily goods. Its aisles form distinct trading areas.",
-        "walk": "Choose your return entrance before going in. Start with the batik stalls, then look for food or spices depending on what you want."
+        "walk": "Choose your return entrance before going in. Start with the batik stalls, then look for food or spices depending on what you want.",
+        "faq": [
+          "Where should our group agree to meet?",
+          "Choose an entrance or landmark on the Malioboro side before entering the stalls."
+        ]
       }
     },
     "operator": {
@@ -854,14 +1038,22 @@
         "arrival": "Turun di sisi jalan yang memiliki trotoar dan gunakan penyeberangan yang tersedia untuk berganti sudut.",
         "photo": "Gunakan zoom dari trotoar saat cahaya senja; jangan berdiri di pulau tengah atau jalur lalu lintas.",
         "history": "Tugu sekarang menggantikan Golong Gilig lama yang rusak karena gempa. Bentuk putihnya menjadi penanda persimpangan di sumbu bersejarah kota.",
-        "walk": "Amati tugu dari trotoar di satu sudut, lalu gunakan penyeberangan resmi untuk melihatnya dari sisi lain."
+        "walk": "Amati tugu dari trotoar di satu sudut, lalu gunakan penyeberangan resmi untuk melihatnya dari sisi lain.",
+        "faq": [
+          "Bagaimana mengambil foto tanpa masuk jalan raya?",
+          "Gunakan trotoar di sudut persimpangan dan lensa zoom agar tugu tetap memenuhi bingkai."
+        ]
       },
       "en": {
         "look": "The white Tugu Pal Putih marks the city axis at a crossroads. Look at its proportions from the surrounding pavements.",
         "arrival": "Get out on a side with a pavement and use designated crossings to change viewpoints.",
         "photo": "Zoom from the pavement at dusk and stay out of the central island and traffic lanes.",
         "history": "The current white monument replaced the old Golong Gilig after earthquake damage and marks a junction on the city’s historic axis.",
-        "walk": "View the monument from one sidewalk corner, then use a designated crossing for the opposite view."
+        "walk": "View the monument from one sidewalk corner, then use a designated crossing for the opposite view.",
+        "faq": [
+          "How can I take a photo without stepping into traffic?",
+          "Use the sidewalk at a junction corner and zoom in to fill the frame."
+        ]
       }
     },
     "operator": {
@@ -885,14 +1077,22 @@
         "arrival": "Masukkan pintu masuk Gembira Loka Zoo sebagai tujuan karena nama kawasan dapat menempatkan pin di tengah kompleks.",
         "photo": "Ambil foto dari jalur pengunjung tanpa lampu kilat di dekat satwa dan jaga jarak dari pagar.",
         "history": "Kebun binatang di tepi Sungai Gajah Wong ini berkembang sebagai tempat rekreasi dan pendidikan satwa. Jalurnya menghubungkan beberapa zona di medan yang bertingkat.",
-        "walk": "Pilih dua zona dari peta pintu masuk, jalani satu putaran dan sisakan waktu untuk kembali ke pintu yang sama."
+        "walk": "Pilih dua zona dari peta pintu masuk, jalani satu putaran dan sisakan waktu untuk kembali ke pintu yang sama.",
+        "faq": [
+          "Bagaimana merencanakan kunjungan bersama anak kecil?",
+          "Pilih beberapa zona berdekatan dan tandai tempat beristirahat pada peta sebelum masuk."
+        ]
       },
       "en": {
         "look": "Use the zoo map to choose animal zones before setting out and allow breaks between widely spaced sections.",
         "arrival": "Set the Gembira Loka Zoo entrance as your destination because a general pin can take you to the middle of the grounds.",
         "photo": "Photograph from visitor paths without flash near animals and keep clear of barriers.",
         "history": "The zoo by the Gajah Wong River developed as a place for recreation and learning about wildlife. Paths connect several zones across uneven terrain.",
-        "walk": "Choose two zones from the entrance map, make a loop and leave time to return to the same gate."
+        "walk": "Choose two zones from the entrance map, make a loop and leave time to return to the same gate.",
+        "faq": [
+          "How should I plan a visit with young children?",
+          "Choose a few nearby zones and mark rest stops on the map before setting off."
+        ]
       }
     },
     "operator": {
@@ -916,14 +1116,22 @@
         "arrival": "Tuju kompleks Makam Raja Mataram di Jagalan; berjalanlah dari titik turun agar tidak menghalangi gang sekitar masjid.",
         "photo": "Batasi foto pada halaman dan gerbang yang diizinkan, lalu ikuti arahan penjaga makam.",
         "history": "Makam kerajaan ini menandai peran Kotagede sebagai pusat awal Mataram Islam. Gerbang dan halaman berlapis menuntun dari lingkungan masjid ke area makam.",
-        "walk": "Mulai dari pelataran masjid, perhatikan perubahan gerbang dan berhenti di tempat petugas menjelaskan tata cara memasuki makam."
+        "walk": "Mulai dari pelataran masjid, perhatikan perubahan gerbang dan berhenti di tempat petugas menjelaskan tata cara memasuki makam.",
+        "faq": [
+          "Bagaimana mengetahui aturan masuk makam?",
+          "Tanyakan tata cara berpakaian dan batas akses kepada petugas di pelataran sebelum melanjutkan."
+        ]
       },
       "en": {
         "look": "The burial complex of early Mataram rulers has successive gateways and courtyards. The inner area follows pilgrimage customs.",
         "arrival": "Head to the Makam Raja Mataram complex in Jagalan and walk from the drop-off to keep lanes around the mosque clear.",
         "photo": "Limit photographs to permitted courtyards and gates and follow the custodians’ directions.",
         "history": "The royal cemetery recalls Kotagede’s role as an early centre of Islamic Mataram. A sequence of gates and courts leads from the mosque area toward the tombs.",
-        "walk": "Start in the mosque court, notice how the gateways change and pause where attendants explain the rules for entering the tomb area."
+        "walk": "Start in the mosque court, notice how the gateways change and pause where attendants explain the rules for entering the tomb area.",
+        "faq": [
+          "How do I learn the rules for entering the tomb area?",
+          "Ask the court attendants about clothing requirements and access boundaries before proceeding."
+        ]
       }
     },
     "operator": {
@@ -947,14 +1155,22 @@
         "arrival": "Gunakan pin Puncak Becici di Muntuk, lalu ikuti jalur resmi dari area parkir.",
         "photo": "Pakai batang pinus sebagai bingkai dari jalur; dekat tepi, gunakan hanya titik pandang berpagar yang terbuka.",
         "history": "Puncak Becici berkembang sebagai wisata hutan di kawasan RPH Mangunan. Di antara tegakan pinus, tepi bukit membuka pandangan ke dataran di bawahnya.",
-        "walk": "Ikuti jalan setapak ke titik pandang berpagar, lalu kembali melalui jalur pinus sebelum turun ke tempat parkir."
+        "walk": "Ikuti jalan setapak ke titik pandang berpagar, lalu kembali melalui jalur pinus sebelum turun ke tempat parkir.",
+        "faq": [
+          "Apa rencana singkat jika cuaca berubah?",
+          "Batasi perjalanan sampai titik yang dekat dengan jalur utama; kembali bila pijakan licin atau pandangan tertutup."
+        ]
       },
       "en": {
         "look": "Pines give way to views across the hills at the lookout. The walk in feels quite different from the open viewing area.",
         "arrival": "Use the Puncak Becici pin in Muntuk and follow the marked path from the parking area.",
         "photo": "Use pine trunks to frame the view from the path and stick to open, protected viewpoints near edges.",
         "history": "Puncak Becici developed as a forest recreation site within the Mangunan forest district. The hillside edge opens a view across the lowlands beyond the pines.",
-        "walk": "Follow the path to a guarded viewpoint, then return through the pines before heading down to parking."
+        "walk": "Follow the path to a guarded viewpoint, then return through the pines before heading down to parking.",
+        "faq": [
+          "What is a short alternative if the weather changes?",
+          "Keep to a stop near the main trail, and turn back if footing becomes slippery or visibility drops."
+        ]
       }
     },
     "operator": {
@@ -978,14 +1194,22 @@
         "arrival": "Cari Hutan Pinus Mangunan di Dlingo; gunakan nama lengkap untuk membedakannya dari kebun buah dan hutan pinus lain.",
         "photo": "Ambil foto sejajar deretan batang dari jalur tanpa menginjak tumbuhan bawah.",
         "history": "Tegakan pinus yang ditanam dalam barisan memberi bentuk khas pada kawasan hutan rekreasi ini. Cahaya berubah cepat antara lorong terbuka dan tajuk rapat.",
-        "walk": "Ikuti jalur utama di antara barisan pohon, berhenti di ruang yang lebih terang, lalu kembali lewat jalur yang sama jika tanah licin."
+        "walk": "Ikuti jalur utama di antara barisan pohon, berhenti di ruang yang lebih terang, lalu kembali lewat jalur yang sama jika tanah licin.",
+        "faq": [
+          "Apa pilihan saat jalur samping basah?",
+          "Tetap pada jalur utama dan gunakan area yang lebih terang sebagai tempat berhenti."
+        ]
       },
       "en": {
         "look": "Parallel pine trunks and filtered light are the main draw. Walk slowly to see how the light changes under the canopy.",
         "arrival": "Search for Hutan Pinus Mangunan in Dlingo by its full name to distinguish it from the fruit garden and other pine forests.",
         "photo": "Photograph along the rows of trunks from the path without stepping on undergrowth.",
         "history": "Planted rows of pines define this recreation forest. Light shifts quickly between open lanes and dense canopy.",
-        "walk": "Follow the main path between the rows, pause in a lighter clearing and retrace your steps if the ground is slippery."
+        "walk": "Follow the main path between the rows, pause in a lighter clearing and retrace your steps if the ground is slippery.",
+        "faq": [
+          "What if the side trails are wet?",
+          "Stay on the main path and use a brighter clearing as a place to pause."
+        ]
       }
     },
     "operator": {
@@ -1009,14 +1233,22 @@
         "arrival": "Dekati lewat Jalan Jogja–Wonosari dan pilih tempat berhenti yang memiliki akses parkir di luar lajur utama.",
         "photo": "Ambil foto dari teras pandang yang aman dan gunakan penopang kecil untuk pemotretan senja.",
         "history": "Deretan perhentian kuliner tumbuh di koridor jalan menuju Gunungkidul. Lereng yang menghadap Yogyakarta memperlihatkan perubahan dari dataran terbuka menjadi hamparan lampu pada malam hari.",
-        "walk": "Pilih satu teras dengan akses dari tempat parkir dan amati arah dataran dari sana. Tetap di sisi jalan yang sama untuk kembali."
+        "walk": "Pilih satu teras dengan akses dari tempat parkir dan amati arah dataran dari sana. Tetap di sisi jalan yang sama untuk kembali.",
+        "faq": [
+          "Kapan sebaiknya memilih tempat parkir?",
+          "Datang sebelum gelap untuk melihat akses dari parkir ke teras dan jalan keluar menuju Patuk."
+        ]
       },
       "en": {
         "look": "This lookout on the slopes of Patuk faces the Yogyakarta plain, with city lights appearing as the sky darkens.",
         "arrival": "Approach along the Jogja–Wonosari road and choose a stop that offers parking off the main carriageway.",
         "photo": "Shoot from a safe viewing terrace and use a small support for dusk exposures.",
         "history": "Roadside food stops developed along the approach to Gunungkidul. The slope facing Yogyakarta turns from an open lowland view into a field of lights after dark.",
-        "walk": "Choose one terrace accessible from parking and look across the plain from there. Stay on the same side of the road on your return."
+        "walk": "Choose one terrace accessible from parking and look across the plain from there. Stay on the same side of the road on your return.",
+        "faq": [
+          "When should I choose where to park?",
+          "Arrive before dark to see the route from parking to the terrace and the exit toward Patuk."
+        ]
       }
     }
   },
@@ -1035,14 +1267,22 @@
         "arrival": "Masukkan Embung Nglanggeran sebagai tujuan dan ikuti jalan masuk waduk; titik awal pendakian Gunung Api Purba berbeda.",
         "photo": "Dari jalur resmi, ambil sudut rendah untuk menempatkan pantulan air di depan bukit batu.",
         "history": "Embung di lereng Nglanggeran dibangun untuk menampung air bagi kawasan kebun. Tanggul dan kolam buatan membingkai batuan bukit purba di sekitarnya.",
-        "walk": "Naik dari parkir ke tepi embung, ikuti ruas terbuka di sepanjang kolam dan berhenti di sisi yang menghadap batuan bukit."
+        "walk": "Naik dari parkir ke tepi embung, ikuti ruas terbuka di sepanjang kolam dan berhenti di sisi yang menghadap batuan bukit.",
+        "faq": [
+          "Di mana mengecek angkutan dari parkir?",
+          "Tanyakan layanan antar-jemput menuju embung di titik kumpul parkir terpadu."
+        ]
       },
       "en": {
         "look": "This hilltop reservoir pairs water reflections with the silhouette of the ancient volcanic cliffs.",
         "arrival": "Set Embung Nglanggeran as the destination and follow the reservoir approach. The ancient volcano trail has a separate starting point.",
         "photo": "From the designated path, use a low angle to place the reflected water in front of the rock hills.",
         "history": "The Nglanggeran hillside reservoir was built to store water for the orchard area. Its embankment and artificial lake frame the ancient rock hills nearby.",
-        "walk": "Climb from parking to the reservoir, follow the open section alongside the water and pause where it faces the rock hills."
+        "walk": "Climb from parking to the reservoir, follow the open section alongside the water and pause where it faces the rock hills.",
+        "faq": [
+          "Where should I check for transport from parking?",
+          "Ask about the reservoir shuttle at the central parking meeting point."
+        ]
       }
     },
     "operator": {
@@ -1066,14 +1306,22 @@
         "arrival": "Tuju Jalan Prof. Ki Amri Yahya di Wirobrajan dan cari pintu acara pada pengumuman penyelenggara.",
         "photo": "Foto lorong kompleks dari area terbuka; untuk karya seni, ikuti ketentuan masing-masing pameran.",
         "history": "Kompleks bekas kampus seni di Wirobrajan ini kini digunakan untuk pameran seni kontemporer. Koridor dan bangunan lama menjadi bagian dari cara pengunjung berpindah antar ruang.",
-        "walk": "Cari ruang acara pada denah, lihat satu galeri sebelum menyeberangi halaman, dan kembali melalui koridor yang dibuka untuk pengunjung."
+        "walk": "Cari ruang acara pada denah, lihat satu galeri sebelum menyeberangi halaman, dan kembali melalui koridor yang dibuka untuk pengunjung.",
+        "faq": [
+          "Bagaimana memastikan ada pameran sesuai minat?",
+          "Periksa agenda museum sebelum berangkat, lalu catat nama ruang atau pintu yang dicantumkan penyelenggara."
+        ]
       },
       "en": {
         "look": "Exhibition spaces in a former arts campus host temporary shows. Plan the visit around the current programme.",
         "arrival": "Head to Jalan Prof. Ki Amri Yahya in Wirobrajan and look for the event’s entrance in the organiser’s announcement.",
         "photo": "Photograph the complex’s corridors from public areas and follow each exhibition’s rules for artworks.",
         "history": "This former art campus in Wirobrajan now hosts contemporary exhibitions. Its old buildings and corridors shape how visitors move between galleries.",
-        "walk": "Locate the event room on the map, visit one gallery before crossing the courtyard and return along the corridors open to visitors."
+        "walk": "Locate the event room on the map, visit one gallery before crossing the courtyard and return along the corridors open to visitors.",
+        "faq": [
+          "How can I find an exhibition that suits me?",
+          "Check the museum programme before leaving and note the room or entrance named by the organiser."
+        ]
       }
     },
     "operator": {
