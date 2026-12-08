@@ -4,7 +4,7 @@ import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import Home from '../client/src/pages/Home';
 import Kalasan from '../client/src/pages/Kalasan';
-import { AttractionPage, Nearby } from '../client/src/pages/Nearby';
+import { AttractionPage, Nearby, HalfDay, halfDayPath, halfDayCopy } from '../client/src/pages/Nearby';
 import {
   attractionPath, attractions, attractionTitle, localizedPath, nearbyPath,
 } from '../client/src/lib/attractions';
@@ -12,7 +12,7 @@ import kalasan from '../client/src/data/kalasan.json';
 const origin='https://sambisari.com';const dir=path.resolve('dist/public');
 const homePaths = ['', 'privacy-policy/', 'terms-of-service/', 'cookie-settings/'];
 const guidePlaces = attractions.filter(place => place.slug !== 'candi-kalasan');
-const routes = [...homePaths, 'candi-kalasan/', nearbyPath, ...guidePlaces.map(attractionPath)];
+const routes = [...homePaths, 'candi-kalasan/', nearbyPath, halfDayPath, ...guidePlaces.map(attractionPath)];
 const languages = ['id', 'en'] as const;
 const landing = {
  id: {
@@ -33,11 +33,12 @@ for (const [index, slug] of routes.entries()) for (const lang of languages) {
  const route = localizedPath(lang, slug);
  const item = guidePlaces.find(place => attractionPath(place) === slug);
  const isKalasan = slug === 'candi-kalasan/';
+ const isHalfDay = slug === halfDayPath;
  const isNearby = slug === nearbyPath;
  const title = item ? attractionTitle(item, lang) : isKalasan ? kalasan.copy[lang].title :
-   isNearby ? landing[lang].title : titles[lang][index];
+   isHalfDay ? halfDayCopy[lang].title : isNearby ? landing[lang].title : titles[lang][index];
  const description = item ? item.copy[lang].look : isKalasan ? kalasan.copy[lang].description :
-   isNearby ? landing[lang].description : descriptions[lang][index];
+   isHalfDay ? halfDayCopy[lang].intro : isNearby ? landing[lang].description : descriptions[lang][index];
  const image = item?.image ?? (isKalasan ? '/candi-kalasan-fhikri-latifi.jpg' : '/01-sambisari-main-temple-crisco1492.jpg');
  const alternates = [...languages, 'x-default'].map(code =>
    `<link rel="alternate" hreflang="${code}" href="${origin + localizedPath(code === 'en' ? 'en' : 'id', slug)}">`
@@ -45,6 +46,7 @@ for (const [index, slug] of routes.entries()) for (const lang of languages) {
  const head = `<title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow"><link rel="canonical" href="${origin + route}">${alternates}<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${origin + route}"><meta property="og:locale" content="${lang === 'id' ? 'id_ID' : 'en_US'}"><meta property="og:image" content="${origin + image}"><meta name="twitter:card" content="summary_large_image">`;
  const body = renderToString(item ? <AttractionPage place={item} lang={lang}/> :
    isKalasan ? <Kalasan lang={lang}/> :
+   isHalfDay ? <HalfDay lang={lang}/> :
    isNearby ? <Nearby lang={lang}/> :
    <Home initialLang={lang} initialPath={route}/>);
  const html = template.replace(/<html lang="[^"]*">/, `<html lang="${lang}">`)

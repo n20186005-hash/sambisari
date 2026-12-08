@@ -209,7 +209,17 @@
       "id": "Tarif Perbup Sleman 92/2024 per orang: domestik Rp14.750, pelajar domestik Rp4.750, mancanegara Rp19.750.",
       "en": "Sleman Regulation 92/2024 lists IDR 14,750 for domestic visitors, IDR 4,750 for domestic students and IDR 19,750 for international visitors, per person."
     },
-    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4"
+    "feeSource": "https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4",
+    "hours": {
+      "id": "Setiap hari 08.00–17.00 WIB.",
+      "en": "Daily 08:00–17:00 WIB."
+    },
+    "hoursSource": "https://rri.co.id/yogyakarta/wisata/2589894/candi-ijo-sajikan-panorama-indah-sejarah-dari-ketinggian-yogyakarta",
+    "rating": {
+      "id": "4,7/5 · 2.100 ulasan Google, ditampilkan oleh Jogjagem (diakses 8 Desember 2026).",
+      "en": "4.7/5 · 2,100 Google reviews, displayed by Jogjagem (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://www.jogjagem.com/en/destinations/candi-ijo"
   },
   {
     "slug": "candi-barong",
@@ -307,7 +317,17 @@
         "arrival": "Use the Lava Bantal pin in Watuadeg and approach the outcrop from the entrance along the visitor path.",
         "photo": "Zoom from stable ground to capture rounded shapes without going down into the river."
       }
-    }
+    },
+    "hours": {
+      "id": "Area terbuka; kunjungi saat terang.",
+      "en": "Open-air site; visit in daylight."
+    },
+    "hoursSource": "https://geoparkjogja.jogjaprov.go.id/geosites/lava-bantal-berbah",
+    "fees": {
+      "id": "Gratis masuk.",
+      "en": "Free admission."
+    },
+    "feeSource": "https://geoparkjogja.jogjaprov.go.id/geosites/lava-bantal-berbah"
   },
   {
     "slug": "tebing-breksi",
@@ -329,7 +349,22 @@
         "arrival": "Head to the Taman Tebing Breksi entrance in Sambirejo and continue to Candi Ijo by vehicle if visiting both.",
         "photo": "Photograph the reliefs from below, then use a wide angle from the upper terrace when open."
       }
-    }
+    },
+    "fees": {
+      "id": "Hari kerja: domestik Rp10.000, mancanegara Rp20.000. Akhir pekan dan libur nasional: domestik Rp15.000, mancanegara Rp30.000.",
+      "en": "Weekdays: domestic IDR 10,000, international IDR 20,000. Weekends and public holidays: domestic IDR 15,000, international IDR 30,000."
+    },
+    "feeSource": "https://www.indonesia.travel/id/en/travel-ideas/adventure/wisata-ke-tebing-breksi-makin-asyik-setelah-tahu-informasi-ini",
+    "rating": {
+      "id": "4,5/5 · 65.138 ulasan, ditampilkan oleh ApaBuka (diakses 8 Desember 2026).",
+      "en": "4.5/5 · 65,138 reviews, displayed by ApaBuka (accessed 8 December 2026)."
+    },
+    "ratingSource": "https://apabuka.com/place/tebing-breksi",
+    "hours": {
+      "id": "Setiap hari 08.00–23.00 WIB.",
+      "en": "Daily 08:00–23:00 WIB."
+    },
+    "hoursSource": "https://sekali.id/destinasi-atraksi/tiket-masuk-tebing-breksi/"
   },
   {
     "slug": "candi-plaosan",

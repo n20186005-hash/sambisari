@@ -42,6 +42,7 @@ export function Nearby({ lang }: { lang: Language }) {
     <p className="kalasan-deck">{id
       ? "Susun rute dari Kalasan ke Prambanan dan Berbah, atau pilih pemberhentian di pusat kota, lereng Merapi, dan perbukitan di selatan."
       : "Plan a route from Kalasan to Prambanan and Berbah, or pick stops in the city centre, Merapi foothills and southern hills."}</p>
+    <p><HalfDayLink lang={lang} /></p>
     {regionNames[lang].map((region, group) => {
       const places = attractions.filter(place => place.group === group);
       if (!places.length) return null;
@@ -68,7 +69,7 @@ export function VisitDetails({ place, lang }: { place: Attraction; lang: Languag
         {place.operator && <div>
           <dt>{id ? "Pengelola" : "Management"}</dt><dd><a href={place.source}>{place.operator[lang]}</a></dd>
         </div>}
-        <div><dt>{id ? "Jam buka" : "Opening hours"}</dt><dd>{place.hours?.[lang] ?? source}</dd></div>
+        <div><dt>{id ? "Jam buka" : "Opening hours"}</dt><dd>{place.hoursSource && place.hours ? <a href={place.hoursSource}>{place.hours[lang]}</a> : place.hours?.[lang] ?? source}</dd></div>
         <div><dt>{id ? "Tiket" : "Admission"}</dt><dd>{place.feeSource && place.fees
           ? <a href={place.feeSource}>{place.fees[lang]}</a>
           : place.fees?.[lang] ?? source}</dd></div>
@@ -97,6 +98,7 @@ export function RelatedAttractions({ place, lang }: { place: Attraction; lang: L
       <a href={localizedPath(lang, attractionPath(item))}>{item.name}</a>
     </li>)}</ul>
     <NearbyLink lang={lang} />
+    {halfDayStops.some(stop => stop.slug === place.slug) && <p><HalfDayLink lang={lang} /></p>}
   </section>;
 }
 
@@ -174,5 +176,62 @@ export function AttractionPage({ place, lang }: { place: Attraction; lang: Langu
       <p><a href={place.source}>{id ? "Sumber informasi tempat" : "Attraction information source"} ↗</a></p>
     </section>
     <RelatedAttractions place={place} lang={lang} />
+  </GuideLayout>;
+}
+
+export const halfDayPath = "kalasan-berbah-sambirejo/";
+export const halfDayCopy = {
+  id: {
+    title: "Rute Setengah Hari Kalasan–Berbah–Sambirejo",
+    intro: "Mulai dari Candi Sambisari, singgah di singkapan lava Sungai Opak, lalu naik ke Tebing Breksi. Sisihkan sekitar empat jam termasuk perjalanan antarstop. Candi Ijo menjadi pilihan tambahan bila masih ada waktu.",
+  },
+  en: {
+    title: "Kalasan–Berbah–Sambirejo Half-Day Itinerary",
+    intro: "Start at Sambisari Temple, stop at the Opak River lava outcrop, and head uphill to Tebing Breksi. Allow about four hours including transfers. Add Candi Ijo if time allows.",
+  },
+};
+
+const halfDayStops = [
+  { slug: "lava-bantal-berbah", time: "09:45", id: "Amati bentuk lava dari titik pandang di tepi sungai. Setelah hujan, tetap di jalur atas dan hindari batu basah di tepi air.", en: "Look for rounded lava forms from a riverside viewpoint. After rain, stay on the upper path and keep off wet rocks by the water." },
+  { slug: "tebing-breksi", time: "11:00", id: "Lihat relief dari pelataran bawah lebih dulu. Naik melalui tangga yang dibuka bila ingin melihat panorama dari atas.", en: "See the reliefs from the lower court first, then take the open staircase if you want a view from above." },
+  { slug: "candi-ijo", time: "12:15", id: "Pemberhentian opsional. Minta pengemudi menggunakan pin Candi Ijo, lalu berjalan dari teras masuk menuju candi induk.", en: "Optional stop. Ask your driver to use the Candi Ijo pin, then walk from the entrance terrace toward the main temple." },
+];
+
+function HalfDayLink({ lang }: { lang: Language }) {
+  return <a href={localizedPath(lang, halfDayPath)}>{halfDayCopy[lang].title} →</a>;
+}
+
+export function HalfDay({ lang }: { lang: Language }) {
+  const id = lang === "id";
+  const t = halfDayCopy[lang];
+  return <GuideLayout lang={lang} path={halfDayPath} title={t.title}>
+    <h1>{t.title}</h1>
+    <p className="kalasan-deck">{t.intro}</p>
+    <figure className="kalasan-photo">
+      <img src="/01-sambisari-main-temple-crisco1492.jpg" alt="Candi Sambisari" />
+      <figcaption><a href="https://commons.wikimedia.org/wiki/Category:Sambisari_Temple">Crisco 1492 / Wikimedia Commons</a></figcaption>
+    </figure>
+    <section className="kalasan-body">
+      <h2>{id ? "Urutan perjalanan" : "Stops in order"}</h2>
+      <p>{id ? "Jam di bawah adalah contoh jadwal dalam WIB. Gunakan mobil atau kendaraan sewaan untuk berpindah, dan sepakati penjemputan di tiap pintu masuk." : "Times below are suggested arrival times in WIB. Travel between stops by car or hired vehicle and arrange pickup at each entrance."}</p>
+      <ol className="attraction-steps">
+        <li><b>08:30 · <a href={localizedPath(lang, "")}>Candi Sambisari</a></b>
+          <p>{id ? "Mulai dari tepian pelataran untuk melihat kompleks yang lebih rendah dari lahan sekitar. Turun lewat tangga pengunjung untuk mengamati candi induk dan candi pendamping." : "Start at the rim to see the complex below ground level. Take the visitor steps to look at the main temple and companion shrines."}</p>
+          <p><a href="https://sisparnas.kemenpar.go.id/p/63606">{id ? "SISParnas mencantumkan 08.00–16.00 hari kerja dan 07.00–17.00 akhir pekan." : "SISParnas lists 08:00–16:00 on weekdays and 07:00–17:00 on weekends."}</a></p>
+          <p><a href="https://peraturan.bpk.go.id/Download/374459/Perbup%20Sleman%20Nomor%2092%20Tahun%202024.pdf#page=4">{id ? "Tarif Perbup Sleman 92/2024: domestik Rp9.750, pelajar domestik Rp3.750, mancanegara Rp19.750." : "Sleman Regulation 92/2024 lists IDR 9,750 domestic, IDR 3,750 domestic students and IDR 19,750 international."}</a></p>
+          <p>{id ? "Google Maps: 4,6/5 dari 8.186 ulasan (19 Oktober 2026)." : "Google Maps: 4.6/5 from 8,186 reviews (19 October 2026)."}{" "}<a href="https://maps.app.goo.gl/YHZQSSJ9LiyG6KUq8">{id ? "Peta dan ulasan Google Maps" : "Google Maps and reviews"} ↗</a></p>
+        </li>
+        {halfDayStops.map(stop => {
+          const place = attractions.find(item => item.slug === stop.slug)!;
+          return <li key={stop.slug}><b>{stop.time} · <a href={localizedPath(lang, attractionPath(place))}>{place.name}</a></b>
+            <p>{stop[lang]}</p>
+            <p>{place.hours?.[lang]} {place.fees?.[lang]} <a href={mapUrl(place)}>{id ? "Peta dan ulasan ↗" : "Map and reviews ↗"}</a></p>
+            {place.rating && <p><a href={place.ratingSource}>{place.rating[lang]}</a></p>}
+          </li>;
+        })}
+      </ol>
+      <p>{id ? "Untuk tiga pemberhentian, akhiri perjalanan di Tebing Breksi. Bila ingin fokus pada candi, lanjutkan langsung ke Candi Ijo setelah Berbah." : "For three stops, finish at Tebing Breksi. For a temple-focused outing, go directly to Candi Ijo after Berbah."}</p>
+    </section>
+    <NearbyLink lang={lang} />
   </GuideLayout>;
 }
