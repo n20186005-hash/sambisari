@@ -57,6 +57,10 @@ export function Nearby({ lang }: { lang: Language }) {
   </GuideLayout>;
 }
 
+function displayAddress(place: Attraction, lang: Language) {
+  return lang === "en" ? (place.addressEn ?? place.address) : place.address;
+}
+
 export function VisitDetails({ place, lang }: { place: Attraction; lang: Language }) {
   const id = lang === "id";
   const map = mapUrl(place);
@@ -65,7 +69,7 @@ export function VisitDetails({ place, lang }: { place: Attraction; lang: Languag
     <section className="kalasan-body">
       <h2>{id ? "Informasi dasar" : "Visitor information"}</h2>
       <dl className="attraction-facts">
-        <div><dt>{id ? "Lokasi" : "Location"}</dt><dd>{place.address}</dd></div>
+        <div><dt>{id ? "Lokasi" : "Location"}</dt><dd>{displayAddress(place, lang)}</dd></div>
         {place.operator && <div>
           <dt>{id ? "Pengelola" : "Management"}</dt><dd><a href={place.operatorSource ?? place.source}>{place.operator[lang]}</a></dd>
         </div>}
@@ -134,14 +138,14 @@ export function AttractionPage({ place, lang }: { place: Attraction; lang: Langu
     url: canonical,
     description: content.look,
     image: "https://sambisari.com" + place.image,
-    address: { "@type": "PostalAddress", streetAddress: place.address, addressCountry: "ID" },
+    address: { "@type": "PostalAddress", streetAddress: displayAddress(place, lang), addressCountry: "ID" },
     hasMap: map,
   };
   return <GuideLayout lang={lang} path={attractionPath(place)} title={place.name}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replaceAll("<", "\\u003c") }} />
     <h1>{place.name}</h1>
     <p className="kalasan-deck">{content.look}</p>
-    <p>{place.address} · <a href={map}>{id ? "Lihat lokasi ↗" : "View location ↗"}</a></p>
+    <p>{displayAddress(place, lang)} · <a href={map}>{id ? "Lihat lokasi ↗" : "View location ↗"}</a></p>
     <figure className="kalasan-photo">
       <img src={place.image} alt={place.name} />
       <figcaption>{place.photoNote && <>{place.photoNote[lang]} · </>}<a href={place.credit}>{id ? "Sumber dan kredit foto" : "Photo source and credit"}</a></figcaption>
@@ -168,7 +172,7 @@ export function AttractionPage({ place, lang }: { place: Attraction; lang: Langu
       <h2>{id ? "Pertanyaan pengunjung" : "Visitor questions"}</h2>
       {[
         [planning.question, planning.answer],
-        [id ? "Apa nama tempat untuk aplikasi kendaraan?" : "Which place name should I use in a ride app?", <a href={map}>{place.mapName} · {place.address}</a>],
+        [id ? "Apa nama tempat untuk aplikasi kendaraan?" : "Which place name should I use in a ride app?", <a href={map}>{place.mapName} · {displayAddress(place, lang)}</a>],
         ...(content.faq ? [content.faq] : []),
         [id ? "Bagaimana mengecek jadwal atau tiket?" : "How do I check hours or tickets?", <a href={place.source}>{id ? "Buka informasi tempat sebelum berangkat." : "Open visitor information before leaving."}</a>],
         [id ? "Bagaimana mengecek akses tanpa tangga?" : "How can I check for step-free access?", id ? "Tanyakan kepada petugas tentang jalur dari titik turun ke area utama, termasuk permukaan jalan dan tangga." : "Ask staff about the route from the drop-off to the main visitor area, including surfaces and steps."],
@@ -178,7 +182,7 @@ export function AttractionPage({ place, lang }: { place: Attraction; lang: Langu
     </section>
     <section className="kalasan-map">
       <h2>{id ? "Alamat dan peta" : "Address and map"}</h2>
-      <p>{place.address}, Indonesia</p>
+      <p>{displayAddress(place, lang)}, Indonesia</p>
       <a className="btn btn-dark" href={map}>{id ? "Buka di Google Maps ↗" : "Open in Google Maps ↗"}</a>
       <p><a href={place.source}>{id ? "Sumber informasi tempat" : "Attraction information source"} ↗</a></p>
     </section>

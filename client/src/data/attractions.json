@@ -108,7 +108,7 @@
         "walk": "From the excavation rim, compare the surrounding ground with the temple floor, then trace the arrangement of the main and companion shrines.",
         "faq": [
           "Where is the depth of the site clearest?",
-          "Compare the excavation rim with the courtyard floor before descending."
+          "From above, compare the fence at the edge of the excavation with the courtyard floor before descending."
         ]
       }
     },
@@ -156,7 +156,7 @@
         "walk": "Walk around the temple grounds and look for Ganesha on the west side and the lingga-shaped crown.",
         "faq": [
           "Which side should I check for Ganesha?",
-          "Look for the west-facing niche from outside the shrine."
+          "Look for the niche on the west side from outside the shrine."
         ]
       }
     },
@@ -190,7 +190,7 @@
         "arrival": "Gunakan pintu pengunjung Taman Wisata Candi Prambanan dari Jalan Jogja–Solo; sisihkan waktu untuk berjalan dari gerbang.",
         "photo": "Ambil foto dari pelataran luar untuk melihat susunan menara, lalu cari detail ukiran dari jalur yang dibuka.",
         "history": "Kompleks Hindu abad ke-9 ini menempatkan kuil Siwa di tengah, dengan kuil Brahma dan Wisnu di sisinya. Relief Ramayana dapat dibaca sebagai adegan berurutan.",
-        "walk": "Lihat susunan menara dari pelataran dahulu. Jika galeri terbuka, ikuti pagar langkan dan amati beberapa panel berurutan sebelum beralih ke candi lain.",
+        "walk": "Lihat susunan menara dari pelataran dahulu. Jika galeri terbuka, ikuti langkan batu dan amati beberapa panel berurutan sebelum beralih ke candi lain.",
         "faq": [
           "Apa yang dilihat jika waktu terbatas?",
           "Mulai dari pelataran utama, pilih satu galeri relief yang terbuka, lalu sisakan waktu untuk jalan kembali ke pintu keluar."
@@ -590,7 +590,8 @@
       "id": "Kunjungan di situs ini pernah dikelola melalui kerja sama Pemerintah Kabupaten Klaten dan Balai Pelestarian Kebudayaan Wilayah X pada 2022–2025.",
       "en": "Visitor access was jointly managed by Klaten Regency and Balai Pelestarian Kebudayaan Region X under a 2022–2025 agreement."
     },
-    "operatorSource": "https://web.disbudporapar.klaten.go.id/kabupaten-mauro-jambi-studi-tiru-pengelolaan-candi-di-kabupaten-klaten"
+    "operatorSource": "https://web.disbudporapar.klaten.go.id/kabupaten-mauro-jambi-studi-tiru-pengelolaan-candi-di-kabupaten-klaten",
+    "addressEn": "Bugisan, Prambanan, Klaten, Central Java"
   },
   {
     "slug": "candi-sojiwan",
@@ -629,7 +630,8 @@
       "id": "Kunjungan di situs ini pernah dikelola melalui kerja sama Pemerintah Kabupaten Klaten dan Balai Pelestarian Kebudayaan Wilayah X pada 2022–2025.",
       "en": "Visitor access was jointly managed by Klaten Regency and Balai Pelestarian Kebudayaan Region X under a 2022–2025 agreement."
     },
-    "operatorSource": "https://web.disbudporapar.klaten.go.id/kabupaten-mauro-jambi-studi-tiru-pengelolaan-candi-di-kabupaten-klaten"
+    "operatorSource": "https://web.disbudporapar.klaten.go.id/kabupaten-mauro-jambi-studi-tiru-pengelolaan-candi-di-kabupaten-klaten",
+    "addressEn": "Kebon Dalem Kidul, Prambanan, Klaten, Central Java"
   },
   {
     "slug": "candi-kimpulan",
@@ -668,7 +670,8 @@
       "id": "Balai Pelestarian Kebudayaan Wilayah X dan Universitas Islam Indonesia mengelola situs ini bersama.",
       "en": "Balai Pelestarian Kebudayaan Region X and Universitas Islam Indonesia jointly manage the site."
     },
-    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/3937/candi-kimpulan"
+    "operatorSource": "https://jogjacagar.jogjaprov.go.id/detail/3937/candi-kimpulan",
+    "addressEn": "UII Integrated Campus, Jalan Kaliurang, Sleman"
   },
   {
     "slug": "candi-gampingan",
@@ -745,7 +748,8 @@
     "operator": {
       "id": "Tentara Nasional Indonesia Angkatan Udara",
       "en": "Indonesian Air Force"
-    }
+    },
+    "addressEn": "Adisutjipto Air Base complex, Banguntapan, Bantul"
   },
   {
     "slug": "museum-affandi",
@@ -906,7 +910,8 @@
       "id": "Balai Pelestarian Cagar Budaya DIY berperan dalam pemugaran bangunan Taman Sari.",
       "en": "The Yogyakarta heritage conservation office has carried out restoration work on the Taman Sari buildings."
     },
-    "operatorSource": "https://ejournal.unesa.ac.id/index.php/avatara/article/download/48072/40123#page=8"
+    "operatorSource": "https://ejournal.unesa.ac.id/index.php/avatara/article/download/48072/40123#page=8",
+    "addressEn": "Patehan, Kraton, Yogyakarta City"
   },
   {
     "slug": "kraton-yogyakarta",
@@ -945,7 +950,8 @@
       "id": "Kawedanan Radya Kartiyasa mengelola bagian Keraton yang dibuka untuk pengunjung.",
       "en": "Kawedanan Radya Kartiyasa manages the parts of the palace open to visitors."
     },
-    "operatorSource": "https://kratonjogja.id/"
+    "operatorSource": "https://kratonjogja.id/",
+    "addressEn": "Yogyakarta Palace complex, Yogyakarta City"
   },
   {
     "slug": "benteng-vredeburg",
@@ -981,9 +987,10 @@
       }
     },
     "operator": {
-      "id": "Indonesian Heritage Agency",
+      "id": "Museum dan Cagar Budaya (Indonesian Heritage Agency)",
       "en": "Indonesian Heritage Agency"
-    }
+    },
+    "addressEn": "Jalan Margo Mulyo, Ngupasan, Yogyakarta City"
   },
   {
     "slug": "pasar-beringharjo",
@@ -1021,7 +1028,8 @@
     "operator": {
       "id": "Dinas Perdagangan Kota Yogyakarta",
       "en": "Yogyakarta City Trade Office"
-    }
+    },
+    "addressEn": "Jalan Margo Mulyo, Ngupasan, Yogyakarta City"
   },
   {
     "slug": "tugu-yogyakarta",
@@ -1060,7 +1068,8 @@
       "id": "Kraton Yogyakarta tercatat sebagai pengelola dalam daftar monumen sejarah DIY.",
       "en": "The Palace of Yogyakarta is listed as the steward in the provincial register of historic monuments."
     },
-    "operatorSource": "https://jogjabudaya.jogjaprov.go.id/pencarian/data/3/2019?page=1&sort=-nama"
+    "operatorSource": "https://jogjabudaya.jogjaprov.go.id/pencarian/data/3/2019?page=1&sort=-nama",
+    "addressEn": "Junction of Jalan Jenderal Sudirman and Jalan Margo Utomo, Yogyakarta"
   },
   {
     "slug": "gembira-loka-zoo",
@@ -1099,7 +1108,8 @@
       "id": "PT Buana Alam Tirta mengelola Kebun Raya dan Kebun Binatang Gembira Loka.",
       "en": "PT Buana Alam Tirta operates Gembira Loka Zoo and Botanical Garden."
     },
-    "operatorSource": "https://ppid.karantinaindonesia.go.id/doc/33/LAKIN%20BKHIT%20DIY%202024_%20with%20SP%20Jan.pdf#page=63"
+    "operatorSource": "https://ppid.karantinaindonesia.go.id/doc/33/LAKIN%20BKHIT%20DIY%202024_%20with%20SP%20Jan.pdf#page=63",
+    "addressEn": "Jalan Kebun Raya, Rejowinangun, Yogyakarta City"
   },
   {
     "slug": "kotagede-royal-cemetery",
@@ -1166,7 +1176,7 @@
         "arrival": "Use the Puncak Becici pin in Muntuk and follow the marked path from the parking area.",
         "photo": "Use pine trunks to frame the view from the path and stick to open, protected viewpoints near edges.",
         "history": "Puncak Becici developed as a forest recreation site within the Mangunan forest district. The hillside edge opens a view across the lowlands beyond the pines.",
-        "walk": "Follow the path to a guarded viewpoint, then return through the pines before heading down to parking.",
+        "walk": "Follow the trail to a viewpoint with railings, then return through the pines before heading back down to the car park.",
         "faq": [
           "What is a short alternative if the weather changes?",
           "Keep to a stop near the main trail, and turn back if footing becomes slippery or visibility drops."
@@ -1244,13 +1254,14 @@
         "arrival": "Approach along the Jogja–Wonosari road and choose a stop that offers parking off the main carriageway.",
         "photo": "Shoot from a safe viewing terrace and use a small support for dusk exposures.",
         "history": "Roadside food stops developed along the approach to Gunungkidul. The slope facing Yogyakarta turns from an open lowland view into a field of lights after dark.",
-        "walk": "Choose one terrace accessible from parking and look across the plain from there. Stay on the same side of the road on your return.",
+        "walk": "Choose one terrace that you can reach from the car park and look across the plain from there. Stay on the same side of the road on your return.",
         "faq": [
           "When should I choose where to park?",
           "Arrive before dark to see the route from parking to the terrace and the exit toward Patuk."
         ]
       }
-    }
+    },
+    "addressEn": "Jogja–Wonosari road, Patuk, Gunungkidul"
   },
   {
     "slug": "embung-nglanggeran",
@@ -1328,6 +1339,7 @@
       "id": "Yayasan Yogyakarta Seni Nusantara mengelola Jogja National Museum.",
       "en": "The Yogyakarta Seni Nusantara Foundation manages Jogja National Museum."
     },
-    "operatorSource": "https://penghubung.acehprov.go.id/berita/kajian-pengelolaan-museum-tim-subbid-promosi-dan-pameran-kunjungi-tiga-museum-dengan-karakter-berbeda/"
+    "operatorSource": "https://penghubung.acehprov.go.id/berita/kajian-pengelolaan-museum-tim-subbid-promosi-dan-pameran-kunjungi-tiga-museum-dengan-karakter-berbeda/",
+    "addressEn": "Jalan Prof. Ki Amri Yahya, Wirobrajan, Yogyakarta City"
   }
 ]
