@@ -67,7 +67,7 @@ export function VisitDetails({ place, lang }: { place: Attraction; lang: Languag
       <dl className="attraction-facts">
         <div><dt>{id ? "Lokasi" : "Location"}</dt><dd>{place.address}</dd></div>
         {place.operator && <div>
-          <dt>{id ? "Pengelola" : "Management"}</dt><dd><a href={place.source}>{place.operator[lang]}</a></dd>
+          <dt>{id ? "Pengelola" : "Management"}</dt><dd><a href={place.operatorSource ?? place.source}>{place.operator[lang]}</a></dd>
         </div>}
         <div><dt>{id ? "Jam buka" : "Opening hours"}</dt><dd>{place.hoursSource && place.hours ? <a href={place.hoursSource}>{place.hours[lang]}</a> : place.hours?.[lang] ?? source}</dd></div>
         <div><dt>{id ? "Tiket" : "Admission"}</dt><dd>{place.feeSource && place.fees
@@ -110,22 +110,18 @@ export function AttractionPage({ place, lang }: { place: Attraction; lang: Langu
   const canonical = "https://sambisari.com" + route;
   const planning = [
     {
-      checklist: id ? "Mulai dari halaman pengunjung dan lihat susunan situs sebelum mendekati detail. Ikuti batas akses dan gunakan zoom untuk pahatan yang berada di balik pagar." : "Start in the visitor grounds to read the layout before looking at details. Stay within access boundaries and use zoom for carvings behind barriers.",
       question: id ? "Apa yang perlu dibawa ke situs?" : "What should I bring to the site?",
       answer: id ? "Bawa air, pelindung matahari dan sepatu dengan tapak yang baik. Periksa pijakan saat batu atau tanah basah." : "Bring water, sun protection and shoes with good grip. Watch your footing on wet stone or soil.",
     },
     {
-      checklist: id ? "Pilih satu bagian yang paling ingin dilihat terlebih dahulu. Simpan titik jemput di jalan yang dapat dicapai kendaraan untuk perjalanan berikutnya." : "Start with the part you most want to see. Save a pickup point on a vehicle-accessible street for your next stop.",
       question: id ? "Di mana sebaiknya menginap untuk jadwal kota?" : "Where should I stay for a city itinerary?",
       answer: id ? "Pilih penginapan di pusat Yogyakarta untuk menggabungkan museum, pasar dan kawasan Keraton. Berangkat dari sisi timur kota bila jadwal utama berada di Kalasan atau Prambanan." : "Stay in central Yogyakarta to combine museums, markets and the palace district. The east side of the city is a convenient base if Kalasan or Prambanan is your main itinerary.",
     },
     {
-      checklist: id ? "Selesaikan kunjungan museum sebelum menambah pemberhentian di lereng Merapi. Atur kendaraan pulang sebelum mendaki lebih jauh dari koridor utama." : "Complete the museum visit before adding stops on the Merapi slopes. Arrange your return ride before continuing away from the main road.",
       question: id ? "Apa yang perlu disiapkan untuk cuaca Kaliurang?" : "What should I bring for Kaliurang weather?",
       answer: id ? "Bawa lapisan tipis dan pelindung hujan untuk perpindahan dari kendaraan ke museum. Sisakan waktu ekstra saat jarak pandang di jalan menurun." : "Pack a light layer and rain protection for the walk from the vehicle to the museum. Allow extra time when road visibility drops.",
     },
     {
-      checklist: id ? "Cek cuaca dan kondisi jalan sebelum naik. Ikuti jalur pengunjung, lalu mulai perjalanan kembali sebelum gelap bila belum mengenal jalan." : "Check the weather and road conditions before heading uphill. Stay on visitor paths and start back before dark if the roads are unfamiliar.",
       question: id ? "Kapan sebaiknya berangkat ke perbukitan?" : "When should I leave for the hills?",
       answer: id ? "Berangkat pada siang hari agar tiba dengan cukup cahaya untuk mengenali jalan masuk. Untuk kunjungan senja, rencanakan titik jemput dan rute pulang sebelum memotret." : "Travel during daylight so you can see the approach. For a sunset visit, plan the pickup point and return route before settling in for photographs.",
     },
@@ -150,19 +146,30 @@ export function AttractionPage({ place, lang }: { place: Attraction; lang: Langu
       <img src={place.image} alt={place.name} />
       <figcaption>{place.photoNote && <>{place.photoNote[lang]} · </>}<a href={place.credit}>{id ? "Sumber dan kredit foto" : "Photo source and credit"}</a></figcaption>
     </figure>
+    <section className="kalasan-body attraction-about">
+      <h2>{id ? "Tentang" : "About"} {place.name}</h2>
+      {place.operator && <p><strong>{id ? "Pengelolaan" : "Management"}:</strong>{" "}
+        <a href={place.operatorSource ?? place.source}>{place.operator[lang]}</a>
+      </p>}
+      <p>{content.history}</p>
+      <a href={place.source}>{id ? "Profil tempat dan informasi kunjungan ↗" : "Site profile and visitor information ↗"}</a>
+    </section>
     <VisitDetails place={place} lang={lang} />
+    {place.detailPhoto && <figure className="kalasan-photo">
+      <img src={place.detailPhoto.image} alt={place.detailPhoto[lang]} loading="lazy" />
+      <figcaption><a href={place.credit}>{place.detailPhoto[lang]}</a></figcaption>
+    </figure>}
     <section className="kalasan-body">
       <h2>{id ? "Urutan kunjungan" : "Suggested visit"}</h2>
       <ol className="attraction-steps">
-        <li>{content.arrival}</li>
-        <li>{planning.checklist}</li>
-        <li>{id ? "Buka peta tujuan berikutnya dari daftar di bawah dan periksa titik masuk sebelum berangkat." : "Open the map for your next stop from the guides below and check its entrance before leaving."}</li>
+        <li><a href={map}>{id ? "Atur titik turun untuk" : "Set your drop-off for"} {place.name} ↗</a></li>
+        <li>{content.walk}</li>
       </ol>
       <h2>{id ? "Pertanyaan pengunjung" : "Visitor questions"}</h2>
       {[
         [planning.question, planning.answer],
         [id ? "Apa nama tempat untuk aplikasi kendaraan?" : "Which place name should I use in a ride app?", <a href={map}>{place.mapName} · {place.address}</a>],
-        [id ? "Bisa digabung dengan Candi Sambisari?" : "Can I combine this with Sambisari Temple?", <a href={localizedPath(lang, nearbyPath)}>{regionNames[lang][place.group]} · {id ? "Pilih pemberhentian berdasarkan kawasan." : "Choose stops by area."}</a>],
+        [id ? "Bagaimana melihat ulasan tempat ini?" : "Where can I read reviews for this site?", <a href={map}>{id ? "Buka ulasan" : "Open reviews for"} {place.name} ↗</a>],
         [id ? "Bagaimana mengecek jadwal atau tiket?" : "How do I check hours or tickets?", <a href={place.source}>{id ? "Buka informasi tempat sebelum berangkat." : "Open visitor information before leaving."}</a>],
         [id ? "Bagaimana mengecek akses tanpa tangga?" : "How can I check for step-free access?", id ? "Tanyakan kepada petugas tentang jalur dari titik turun ke area utama, termasuk permukaan jalan dan tangga." : "Ask staff about the route from the drop-off to the main visitor area, including surfaces and steps."],
       ].map(([question, answer]) => <details key={String(question)} className="attraction-question">
